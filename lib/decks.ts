@@ -49,7 +49,7 @@ export const decks: Record<DeckId, Deck> = {
     label: "Words",
     singular: "word",
     plural: "words",
-    description: "JLPT N5 vocabulary, pages 1 to 11",
+    description: "The JLPT N5 vocabulary list",
     cards: words.map((w) => ({
       id: w.id,
       prompt: w.kanji || w.kana,

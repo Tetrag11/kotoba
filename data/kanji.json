@@ -104,19 +104,19 @@
   "n5": true,
   "examples": [
    {
+    "word": "人",
+    "reading": "ひと",
+    "english": "person"
+   },
+   {
     "word": "大人",
     "reading": "おとな",
     "english": "adult"
    },
    {
-    "word": "外国人",
-    "reading": "がいこくじん",
-    "english": "foreigner"
-   },
-   {
-    "word": "人",
-    "reading": "ひと",
-    "english": "person"
+    "word": "一人",
+    "reading": "ひとり",
+    "english": "one person"
    }
   ]
  },
@@ -131,19 +131,19 @@
   "n5": true,
   "examples": [
    {
+    "word": "年",
+    "reading": "とし",
+    "english": "year"
+   },
+   {
     "word": "去年",
     "reading": "きょねん",
     "english": "last year"
    },
    {
-    "word": "一昨年",
-    "reading": "おととし",
-    "english": "year before last"
-   },
-   {
-    "word": "年",
-    "reading": "とし",
-    "english": "year"
+    "word": "今年",
+    "reading": "ことし",
+    "english": "this year"
    }
   ]
  },
@@ -169,9 +169,9 @@
     "english": "adult"
    },
    {
-    "word": "大きい",
-    "reading": "おおきい",
-    "english": "big"
+    "word": "大学",
+    "reading": "だいがく",
+    "english": "university"
    }
   ]
  },
@@ -188,7 +188,7 @@
   "examples": [
    {
     "word": "十",
-    "reading": "じゅう とお",
+    "reading": "じゅう/とお",
     "english": "ten"
    },
    {
@@ -222,7 +222,7 @@
    {
     "word": "二つ",
     "reading": "ふたつ",
-    "english": "two"
+    "english": "two (things)"
    },
    {
     "word": "二人",
@@ -381,7 +381,7 @@
    {
     "word": "三つ",
     "reading": "みっつ",
-    "english": "three"
+    "english": "three (things)"
    }
   ]
  },
@@ -570,12 +570,12 @@
    {
     "word": "半分",
     "reading": "はんぶん",
-    "english": "half minute"
+    "english": "half"
    },
    {
     "word": "分かる",
     "reading": "わかる",
-    "english": "to be understood"
+    "english": "to understand"
    }
   ]
  },
@@ -686,14 +686,14 @@
     "english": "student"
    },
    {
-    "word": "生まれる",
-    "reading": "うまれる",
-    "english": "to be born"
-   },
-   {
     "word": "生徒",
     "reading": "せいと",
     "english": "pupil"
+   },
+   {
+    "word": "先生",
+    "reading": "せんせい",
+    "english": "teacher, doctor"
    }
   ]
  },
@@ -708,6 +708,11 @@
   "n5": true,
   "examples": [
    {
+    "word": "五",
+    "reading": "ご",
+    "english": "five"
+   },
+   {
     "word": "五日",
     "reading": "いつか",
     "english": "five days, fifth day"
@@ -715,11 +720,6 @@
    {
     "word": "五つ",
     "reading": "いつつ",
-    "english": "five"
-   },
-   {
-    "word": "五",
-    "reading": "ご",
     "english": "five"
    }
   ]
@@ -779,9 +779,9 @@
     "english": "jacket"
    },
    {
-    "word": "上げる",
-    "reading": "あげる",
-    "english": "to give"
+    "word": "上手",
+    "reading": "じょうず",
+    "english": "skillful"
    }
   ]
  },
@@ -833,18 +833,18 @@
   "examples": [
    {
     "word": "四",
-    "reading": "し / よん",
+    "reading": "し/よん",
     "english": "four"
    },
    {
     "word": "四日",
     "reading": "よっか",
-    "english": "four days, fouth day of the month"
+    "english": "four days, fourth day of the month"
    },
    {
     "word": "四つ",
     "reading": "よっつ",
-    "english": "four"
+    "english": "four (things)"
    }
   ]
  },
@@ -930,7 +930,7 @@
    {
     "word": "九つ",
     "reading": "ここのつ",
-    "english": "nine"
+    "english": "nine (things)"
    }
   ]
  },
@@ -951,14 +951,14 @@
     "english": "entrance"
    },
    {
-    "word": "入れる",
-    "reading": "いれる",
-    "english": "to put in"
-   },
-   {
     "word": "入る",
     "reading": "はいる",
     "english": "to enter, to contain"
+   },
+   {
+    "word": "入れる",
+    "reading": "いれる",
+    "english": "to put in"
    }
   ]
  },
@@ -1073,19 +1073,19 @@
   "n5": true,
   "examples": [
    {
+    "word": "子供",
+    "reading": "こども",
+    "english": "child"
+   },
+   {
+    "word": "帽子",
+    "reading": "ぼうし",
+    "english": "hat"
+   },
+   {
     "word": "お菓子",
     "reading": "おかし",
     "english": "sweets, candy"
-   },
-   {
-    "word": "男の子",
-    "reading": "おとこのこ",
-    "english": "boy"
-   },
-   {
-    "word": "女の子",
-    "reading": "おんなのこ",
-    "english": "girl"
    }
   ]
  },
@@ -1112,6 +1112,11 @@
   "n5": true,
   "examples": [
    {
+    "word": "外",
+    "reading": "そと",
+    "english": "outside"
+   },
+   {
     "word": "外国",
     "reading": "がいこく",
     "english": "foreign country"
@@ -1120,11 +1125,6 @@
     "word": "外国人",
     "reading": "がいこくじん",
     "english": "foreigner"
-   },
-   {
-    "word": "外",
-    "reading": "そと",
-    "english": "outside"
    }
   ]
  },
@@ -1147,7 +1147,7 @@
    {
     "word": "八つ",
     "reading": "やっつ",
-    "english": "eight"
+    "english": "eight (things)"
    },
    {
     "word": "八日",
@@ -1189,7 +1189,7 @@
    {
     "word": "六つ",
     "reading": "むっつ",
-    "english": "six"
+    "english": "six (things)"
    }
   ]
  },
@@ -1210,14 +1210,14 @@
   "n5": true,
   "examples": [
    {
-    "word": "靴下",
-    "reading": "くつした",
-    "english": "socks"
-   },
-   {
     "word": "下",
     "reading": "した",
     "english": "below"
+   },
+   {
+    "word": "靴下",
+    "reading": "くつした",
+    "english": "socks"
    },
    {
     "word": "下手",
@@ -1334,13 +1334,13 @@
   "examples": [
    {
     "word": "七",
-    "reading": "しち / なな",
+    "reading": "しち/なな",
     "english": "seven"
    },
    {
     "word": "七つ",
     "reading": "ななつ",
-    "english": "seven"
+    "english": "seven (things)"
    },
    {
     "word": "七日",
@@ -1625,7 +1625,7 @@
   "n5": true,
   "examples": [
    {
-    "word": "川/河",
+    "word": "川",
     "reading": "かわ",
     "english": "river"
    }
@@ -1718,7 +1718,7 @@
    {
     "word": "半分",
     "reading": "はんぶん",
-    "english": "half minute"
+    "english": "half"
    }
   ]
  },
@@ -2193,7 +2193,7 @@
     "english": "(honorable) mother"
    },
    {
-    "word": "伯母さん/叔母さん",
+    "word": "伯母さん",
     "reading": "おばさん",
     "english": "aunt"
    }
@@ -2363,6 +2363,11 @@
   "n5": true,
   "examples": [
    {
+    "word": "伯父さん",
+    "reading": "おじさん",
+    "english": "uncle, middle aged gentleman"
+   },
+   {
     "word": "お父さん",
     "reading": "おとうさん",
     "english": "(honorable) father"
@@ -2371,11 +2376,6 @@
     "word": "お祖父さん",
     "reading": "おじいさん",
     "english": "grandfather, male senior citizen"
-   },
-   {
-    "word": "伯父さん/叔父さん",
-    "reading": "おじさん",
-    "english": "uncle, middle aged gentleman"
    }
   ]
  },
@@ -2391,6 +2391,318 @@
     "word": "雨",
     "reading": "あめ",
     "english": "rain"
+   }
+  ]
+ },
+ {
+  "id": "kanji-魚",
+  "kanji": "魚",
+  "english": "fish",
+  "tip": "A fish standing on its tail: head, scaly body, and fins along the bottom.",
+  "similar": "The four dots at the bottom are fins here, not 灬 fire.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "魚",
+    "reading": "さかな",
+    "english": "fish"
+   }
+  ]
+ },
+ {
+  "id": "kanji-耳",
+  "kanji": "耳",
+  "english": "ear",
+  "accept": [
+   "ears"
+  ],
+  "tip": "An ear, with its folds inside.",
+  "similar": "聞 (to hear) has 耳 inside the gate. 目 (eye) has no stroke poking out.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "耳",
+    "reading": "みみ",
+    "english": "ear"
+   }
+  ]
+ },
+ {
+  "id": "kanji-多",
+  "kanji": "多",
+  "english": "many",
+  "accept": [
+   "frequent",
+   "much"
+  ],
+  "parts": [
+   {
+    "char": "夕",
+    "meaning": "evening"
+   },
+   {
+    "char": "夕",
+    "meaning": "evening"
+   }
+  ],
+  "tip": "Evening after evening: many.",
+  "similar": "外 (outside) has a single 夕.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "多い",
+    "reading": "おおい",
+    "english": "many"
+   }
+  ]
+ },
+ {
+  "id": "kanji-安",
+  "kanji": "安",
+  "english": "cheap, peaceful",
+  "accept": [
+   "safe",
+   "inexpensive",
+   "relaxed",
+   "relax",
+   "low",
+   "quiet",
+   "rested",
+   "contented"
+  ],
+  "parts": [
+   {
+    "char": "宀",
+    "meaning": "roof"
+   },
+   {
+    "char": "女",
+    "meaning": "woman"
+   }
+  ],
+  "tip": "A woman (女) safe at home under a roof (宀): peaceful. A peaceful price is a cheap one.",
+  "similar": "字 and 家 also have the 宀 roof.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "安い",
+    "reading": "やすい",
+    "english": "cheap"
+   }
+  ]
+ },
+ {
+  "id": "kanji-道",
+  "kanji": "道",
+  "english": "road, way",
+  "accept": [
+   "street",
+   "path",
+   "road-way",
+   "district",
+   "journey",
+   "course",
+   "moral",
+   "teachings"
+  ],
+  "parts": [
+   {
+    "char": "辶",
+    "meaning": "movement"
+   },
+   {
+    "char": "首",
+    "meaning": "neck"
+   }
+  ],
+  "tip": "A head (首) moving forward (辶): the way ahead.",
+  "similar": "週 (week) also has 辶.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "道",
+    "reading": "みち",
+    "english": "street"
+   }
+  ]
+ },
+ {
+  "id": "kanji-社",
+  "kanji": "社",
+  "english": "company, shrine",
+  "accept": [
+   "society",
+   "firm",
+   "office",
+   "association"
+  ],
+  "parts": [
+   {
+    "char": "礻",
+    "meaning": "altar"
+   },
+   {
+    "char": "土",
+    "meaning": "earth"
+   }
+  ],
+  "tip": "An altar (礻) on the earth (土): a shrine where people gather, and later a company.",
+  "similar": "祖 (ancestor) also has 礻.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "会社",
+    "reading": "かいしゃ",
+    "english": "company"
+   }
+  ]
+ },
+ {
+  "id": "kanji-口",
+  "kanji": "口",
+  "english": "mouth",
+  "accept": [
+   "opening"
+  ],
+  "tip": "A picture of an open mouth.",
+  "similar": "The bigger box 囗 wraps around other parts, as in 国 (country).",
+  "n5": true,
+  "examples": [
+   {
+    "word": "口",
+    "reading": "くち",
+    "english": "mouth, opening"
+   },
+   {
+    "word": "入口",
+    "reading": "いりぐち",
+    "english": "entrance"
+   },
+   {
+    "word": "出口",
+    "reading": "でぐち",
+    "english": "exit"
+   }
+  ]
+ },
+ {
+  "id": "kanji-少",
+  "kanji": "少",
+  "english": "a little, few",
+  "parts": [
+   {
+    "char": "小",
+    "meaning": "small"
+   },
+   {
+    "char": "丿",
+    "meaning": "slash"
+   }
+  ],
+  "tip": "Small (小), with a slash taking a bit more away: just a little.",
+  "similar": "小 (small) has no slash at the bottom.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "少し",
+    "reading": "すこし",
+    "english": "a little, a few"
+   },
+   {
+    "word": "少ない",
+    "reading": "すくない",
+    "english": "a few"
+   }
+  ]
+ },
+ {
+  "id": "kanji-空",
+  "kanji": "空",
+  "english": "sky, empty",
+  "accept": [
+   "air",
+   "void",
+   "vacant",
+   "vacuum"
+  ],
+  "parts": [
+   {
+    "char": "穴",
+    "meaning": "hole"
+   },
+   {
+    "char": "工",
+    "meaning": "craft"
+   }
+  ],
+  "tip": "Looking up out of a hole (穴) at the empty sky.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "空",
+    "reading": "そら",
+    "english": "sky"
+   }
+  ]
+ },
+ {
+  "id": "kanji-足",
+  "kanji": "足",
+  "english": "foot, leg",
+  "accept": [
+   "enough",
+   "be sufficient"
+  ],
+  "parts": [
+   {
+    "char": "口",
+    "meaning": "kneecap"
+   },
+   {
+    "char": "止",
+    "meaning": "stop"
+   }
+  ],
+  "tip": "A kneecap above a foot planted on the ground.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "足",
+    "reading": "あし",
+    "english": "foot, leg"
+   }
+  ]
+ },
+ {
+  "id": "kanji-店",
+  "kanji": "店",
+  "english": "shop",
+  "accept": [
+   "store"
+  ],
+  "parts": [
+   {
+    "char": "广",
+    "meaning": "eaves"
+   },
+   {
+    "char": "占",
+    "meaning": "occupy"
+   }
+  ],
+  "tip": "Someone sets up (占) under the eaves (广): a shop.",
+  "similar": "庭 (garden) also has 广.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "店",
+    "reading": "みせ",
+    "english": "shop"
+   },
+   {
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "english": "coffee lounge"
    }
   ]
  },
@@ -2415,7 +2727,329 @@
    }
   ],
   "tip": "People gather under one roof to meet.",
-  "similar": "今 (now) has the same roof, but only a small hook underneath."
+  "similar": "今 (now) has the same roof, but only a small hook underneath.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "会う",
+    "reading": "あう",
+    "english": "to meet"
+   },
+   {
+    "word": "会社",
+    "reading": "かいしゃ",
+    "english": "company"
+   }
+  ]
+ },
+ {
+  "id": "kanji-古",
+  "kanji": "古",
+  "english": "old",
+  "accept": [
+   "ancient"
+  ],
+  "parts": [
+   {
+    "char": "十",
+    "meaning": "ten"
+   },
+   {
+    "char": "口",
+    "meaning": "mouth"
+   }
+  ],
+  "tip": "A story passed down through ten (十) mouths (口): old.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "古い",
+    "reading": "ふるい",
+    "english": "old (not for people)"
+   }
+  ]
+ },
+ {
+  "id": "kanji-新",
+  "kanji": "新",
+  "english": "new",
+  "parts": [
+   {
+    "char": "立",
+    "meaning": "stand"
+   },
+   {
+    "char": "木",
+    "meaning": "tree"
+   },
+   {
+    "char": "斤",
+    "meaning": "axe"
+   }
+  ],
+  "tip": "Stand (立) by a tree (木) and cut it with an axe (斤): fresh new wood.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "新聞",
+    "reading": "しんぶん",
+    "english": "newspaper"
+   },
+   {
+    "word": "新しい",
+    "reading": "あたらしい",
+    "english": "new"
+   }
+  ]
+ },
+ {
+  "id": "kanji-買",
+  "kanji": "買",
+  "english": "to buy",
+  "parts": [
+   {
+    "char": "罒",
+    "meaning": "net"
+   },
+   {
+    "char": "貝",
+    "meaning": "shell"
+   }
+  ],
+  "tip": "Shells (貝) were money. Catch them in a net (罒) and go buying.",
+  "similar": "売 (to sell) has no money in it. 貸 (to lend) has 貝 at the bottom too.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "買う",
+    "reading": "かう",
+    "english": "to buy"
+   },
+   {
+    "word": "買い物",
+    "reading": "かいもの",
+    "english": "shopping"
+   }
+  ]
+ },
+ {
+  "id": "kanji-週",
+  "kanji": "週",
+  "english": "week",
+  "accept": [
+   "weekly"
+  ],
+  "parts": [
+   {
+    "char": "辶",
+    "meaning": "movement"
+   },
+   {
+    "char": "周",
+    "meaning": "around"
+   }
+  ],
+  "tip": "Days going round (周) and round (辶): a week.",
+  "similar": "道 (road) also has 辶.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "今週",
+    "reading": "こんしゅう",
+    "english": "this week"
+   },
+   {
+    "word": "先週",
+    "reading": "せんしゅう",
+    "english": "last week"
+   },
+   {
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "english": "every week"
+   }
+  ]
+ },
+ {
+  "id": "kanji-花",
+  "kanji": "花",
+  "english": "flower",
+  "parts": [
+   {
+    "char": "艹",
+    "meaning": "plant"
+   },
+   {
+    "char": "化",
+    "meaning": "change"
+   }
+  ],
+  "tip": "Plants (艹) that change (化) from bud to flower.",
+  "similar": "靴 (shoes) also has 化.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "花",
+    "reading": "はな",
+    "english": "flower"
+   },
+   {
+    "word": "花瓶",
+    "reading": "かびん",
+    "english": "a vase"
+   }
+  ]
+ },
+ {
+  "id": "kanji-立",
+  "kanji": "立",
+  "english": "to stand",
+  "accept": [
+   "rise",
+   "stand up",
+   "set up",
+   "erect"
+  ],
+  "tip": "A person standing with feet planted on the ground.",
+  "similar": "音 (sound) has 立 on top.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "立つ",
+    "reading": "たつ",
+    "english": "to stand"
+   }
+  ]
+ },
+ {
+  "id": "kanji-手",
+  "kanji": "手",
+  "english": "hand",
+  "tip": "A hand with its fingers spread.",
+  "similar": "On the left of another kanji it shrinks to 扌, as in 押.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "手",
+    "reading": "て",
+    "english": "hand"
+   },
+   {
+    "word": "切手",
+    "reading": "きって",
+    "english": "postage stamp"
+   },
+   {
+    "word": "上手",
+    "reading": "じょうず",
+    "english": "skillful"
+   }
+  ]
+ },
+ {
+  "id": "kanji-駅",
+  "kanji": "駅",
+  "english": "station",
+  "parts": [
+   {
+    "char": "馬",
+    "meaning": "horse"
+   },
+   {
+    "char": "尺",
+    "meaning": "measure"
+   }
+  ],
+  "tip": "Horse (馬) on the left: stations were once where you changed horses.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "駅",
+    "reading": "えき",
+    "english": "station"
+   }
+  ]
+ },
+ {
+  "id": "kanji-目",
+  "kanji": "目",
+  "english": "eye",
+  "accept": [
+   "eyes",
+   "class",
+   "look",
+   "insight",
+   "experience",
+   "care",
+   "favor"
+  ],
+  "tip": "An eye turned on its side.",
+  "similar": "日 (sun) has one line inside, 目 has two. 耳 (ear) has a stroke poking out.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "目",
+    "reading": "め",
+    "english": "eye"
+   }
+  ]
+ },
+ {
+  "id": "kanji-言",
+  "kanji": "言",
+  "english": "to say",
+  "accept": [
+   "word"
+  ],
+  "tip": "Lines of speech coming out of a mouth (口).",
+  "similar": "On the left side of another kanji it shrinks to 訁, as in 語.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "言う",
+    "reading": "いう",
+    "english": "to say"
+   },
+   {
+    "word": "言葉",
+    "reading": "ことば",
+    "english": "word, language"
+   }
+  ]
+ },
+ {
+  "id": "kanji-飲",
+  "kanji": "飲",
+  "english": "to drink",
+  "accept": [
+   "smoke",
+   "take"
+  ],
+  "parts": [
+   {
+    "char": "飠",
+    "meaning": "eating"
+   },
+   {
+    "char": "欠",
+    "meaning": "open mouth"
+   }
+  ],
+  "tip": "Food (飠) going into an open mouth (欠): drinking.",
+  "similar": "飯 (meal) also has 飠 on the left. 歌 (song) also has 欠.",
+  "n5": true,
+  "examples": [
+   {
+    "word": "飲む",
+    "reading": "のむ",
+    "english": "to drink"
+   },
+   {
+    "word": "飲み物",
+    "reading": "のみもの",
+    "english": "a drink"
+   }
+  ]
  },
  {
   "id": "kanji-青",
@@ -2575,26 +3209,6 @@
   "similar": "飴 (candy) and 館 (hall) also have 飠 food on the left."
  },
  {
-  "id": "kanji-足",
-  "kanji": "足",
-  "english": "foot, leg",
-  "accept": [
-   "enough",
-   "be sufficient"
-  ],
-  "parts": [
-   {
-    "char": "口",
-    "meaning": "kneecap"
-   },
-   {
-    "char": "止",
-    "meaning": "stop"
-   }
-  ],
-  "tip": "A kneecap above a foot planted on the ground."
- },
- {
   "id": "kanji-遊",
   "kanji": "遊",
   "english": "to play",
@@ -2653,26 +3267,6 @@
    }
   ],
   "tip": "頁 on the right is the radical for heads. Picture a bean-shaped (豆) head."
- },
- {
-  "id": "kanji-新",
-  "kanji": "新",
-  "english": "new",
-  "parts": [
-   {
-    "char": "立",
-    "meaning": "stand"
-   },
-   {
-    "char": "木",
-    "meaning": "tree"
-   },
-   {
-    "char": "斤",
-    "meaning": "axe"
-   }
-  ],
-  "tip": "Stand (立) by a tree (木) and cut it with an axe (斤): fresh new wood."
  },
  {
   "id": "kanji-暑",
@@ -2884,16 +3478,6 @@
    }
   ],
   "tip": "One foot (止), then a little (少) further: walking."
- },
- {
-  "id": "kanji-言",
-  "kanji": "言",
-  "english": "to say",
-  "accept": [
-   "word"
-  ],
-  "tip": "Lines of speech coming out of a mouth (口).",
-  "similar": "On the left side of another kanji it shrinks to 訁, as in 語."
  },
  {
   "id": "kanji-家",
@@ -3149,16 +3733,6 @@
    }
   ],
   "tip": "A woman (女) made to combine (兼) two jobs: she hates it."
- },
- {
-  "id": "kanji-口",
-  "kanji": "口",
-  "english": "mouth",
-  "accept": [
-   "opening"
-  ],
-  "tip": "A picture of an open mouth.",
-  "similar": "The bigger box 囗 wraps around other parts, as in 国 (country)."
  },
  {
   "id": "kanji-居",
@@ -3472,22 +4046,6 @@
   "similar": "映 also has 央."
  },
  {
-  "id": "kanji-駅",
-  "kanji": "駅",
-  "english": "station",
-  "parts": [
-   {
-    "char": "馬",
-    "meaning": "horse"
-   },
-   {
-    "char": "尺",
-    "meaning": "measure"
-   }
-  ],
-  "tip": "Horse (馬) on the left: stations were once where you changed horses."
- },
- {
   "id": "kanji-鉛",
   "kanji": "鉛",
   "english": "lead (the metal)",
@@ -3525,27 +4083,6 @@
   ],
   "tip": "A brush (聿) with a bamboo (⺮) handle.",
   "similar": "書 (to write) has the same 聿 brush. 符 also has ⺮ bamboo."
- },
- {
-  "id": "kanji-多",
-  "kanji": "多",
-  "english": "many",
-  "accept": [
-   "frequent",
-   "much"
-  ],
-  "parts": [
-   {
-    "char": "夕",
-    "meaning": "evening"
-   },
-   {
-    "char": "夕",
-    "meaning": "evening"
-   }
-  ],
-  "tip": "Evening after evening: many.",
-  "similar": "外 (outside) has a single 夕."
  },
  {
   "id": "kanji-勢",
@@ -3849,13 +4386,6 @@
   "tip": "A person (人) between the leaves (艹) and the tree (木), picking tea."
  },
  {
-  "id": "kanji-手",
-  "kanji": "手",
-  "english": "hand",
-  "tip": "A hand with its fingers spread.",
-  "similar": "On the left of another kanji it shrinks to 扌, as in 押."
- },
- {
   "id": "kanji-弟",
   "kanji": "弟",
   "english": "younger brother",
@@ -4154,29 +4684,6 @@
   "similar": "薬 (medicine) is 楽 with 艹 plants on top."
  },
  {
-  "id": "kanji-社",
-  "kanji": "社",
-  "english": "company, shrine",
-  "accept": [
-   "society",
-   "firm",
-   "office",
-   "association"
-  ],
-  "parts": [
-   {
-    "char": "礻",
-    "meaning": "altar"
-   },
-   {
-    "char": "土",
-    "meaning": "earth"
-   }
-  ],
-  "tip": "An altar (礻) on the earth (土): a shrine where people gather, and later a company.",
-  "similar": "祖 (ancestor) also has 礻."
- },
- {
   "id": "kanji-階",
   "kanji": "階",
   "english": "floor, storey",
@@ -4214,23 +4721,6 @@
    }
   ],
   "tip": "Steps cut with a tool (殳). With 階 it makes 階段 (stairs)."
- },
- {
-  "id": "kanji-買",
-  "kanji": "買",
-  "english": "to buy",
-  "parts": [
-   {
-    "char": "罒",
-    "meaning": "net"
-   },
-   {
-    "char": "貝",
-    "meaning": "shell"
-   }
-  ],
-  "tip": "Shells (貝) were money. Catch them in a net (罒) and go buying.",
-  "similar": "売 (to sell) has no money in it. 貸 (to lend) has 貝 at the bottom too."
  },
  {
   "id": "kanji-物",
@@ -4409,23 +4899,6 @@
    "antlers"
   ],
   "tip": "An animal's horn with ridges. Horns come to a point, like corners."
- },
- {
-  "id": "kanji-花",
-  "kanji": "花",
-  "english": "flower",
-  "parts": [
-   {
-    "char": "艹",
-    "meaning": "plant"
-   },
-   {
-    "char": "化",
-    "meaning": "change"
-   }
-  ],
-  "tip": "Plants (艹) that change (化) from bud to flower.",
-  "similar": "靴 (shoes) also has 化."
  },
  {
   "id": "kanji-瓶",
@@ -4698,26 +5171,6 @@
    }
   ],
   "tip": "A mouth (口) on the left: taking something in, as in 喫茶店 (café)."
- },
- {
-  "id": "kanji-店",
-  "kanji": "店",
-  "english": "shop",
-  "accept": [
-   "store"
-  ],
-  "parts": [
-   {
-    "char": "广",
-    "meaning": "eaves"
-   },
-   {
-    "char": "占",
-    "meaning": "occupy"
-   }
-  ],
-  "tip": "Someone sets up (占) under the eaves (广): a shop.",
-  "similar": "庭 (garden) also has 广."
  },
  {
   "id": "kanji-切",
@@ -5039,5 +5492,990 @@
   ],
   "tip": "Under a grand roof (宀): a government official.",
   "similar": "館 (hall) adds 飠 food on the left."
+ },
+ {
+  "id": "kanji-結",
+  "kanji": "結",
+  "english": "tie, bind"
+ },
+ {
+  "id": "kanji-構",
+  "kanji": "構",
+  "english": "structure, posture"
+ },
+ {
+  "id": "kanji-婚",
+  "kanji": "婚",
+  "english": "marriage"
+ },
+ {
+  "id": "kanji-玄",
+  "kanji": "玄",
+  "english": "dark, mysterious"
+ },
+ {
+  "id": "kanji-関",
+  "kanji": "関",
+  "english": "connection, barrier"
+ },
+ {
+  "id": "kanji-元",
+  "kanji": "元",
+  "english": "origin, former"
+ },
+ {
+  "id": "kanji-公",
+  "kanji": "公",
+  "english": "public"
+ },
+ {
+  "id": "kanji-園",
+  "kanji": "園",
+  "english": "park, garden"
+ },
+ {
+  "id": "kanji-交",
+  "kanji": "交",
+  "english": "mix, cross"
+ },
+ {
+  "id": "kanji-差",
+  "kanji": "差",
+  "english": "difference"
+ },
+ {
+  "id": "kanji-点",
+  "kanji": "点",
+  "english": "point, dot"
+ },
+ {
+  "id": "kanji-紅",
+  "kanji": "紅",
+  "english": "crimson, deep red"
+ },
+ {
+  "id": "kanji-番",
+  "kanji": "番",
+  "english": "turn, number"
+ },
+ {
+  "id": "kanji-声",
+  "kanji": "声",
+  "english": "voice"
+ },
+ {
+  "id": "kanji-答",
+  "kanji": "答",
+  "english": "answer"
+ },
+ {
+  "id": "kanji-葉",
+  "kanji": "葉",
+  "english": "leaf"
+ },
+ {
+  "id": "kanji-供",
+  "kanji": "供",
+  "english": "offer, companion"
+ },
+ {
+  "id": "kanji-困",
+  "kanji": "困",
+  "english": "trouble"
+ },
+ {
+  "id": "kanji-晩",
+  "kanji": "晩",
+  "english": "evening, night"
+ },
+ {
+  "id": "kanji-財",
+  "kanji": "財",
+  "english": "wealth, property"
+ },
+ {
+  "id": "kanji-布",
+  "kanji": "布",
+  "english": "cloth"
+ },
+ {
+  "id": "kanji-咲",
+  "kanji": "咲",
+  "english": "bloom"
+ },
+ {
+  "id": "kanji-作",
+  "kanji": "作",
+  "english": "make"
+ },
+ {
+  "id": "kanji-文",
+  "kanji": "文",
+  "english": "writing, sentence"
+ },
+ {
+  "id": "kanji-雑",
+  "kanji": "雑",
+  "english": "miscellaneous"
+ },
+ {
+  "id": "kanji-誌",
+  "kanji": "誌",
+  "english": "magazine, record"
+ },
+ {
+  "id": "kanji-砂",
+  "kanji": "砂",
+  "english": "sand"
+ },
+ {
+  "id": "kanji-糖",
+  "kanji": "糖",
+  "english": "sugar"
+ },
+ {
+  "id": "kanji-寒",
+  "kanji": "寒",
+  "english": "cold"
+ },
+ {
+  "id": "kanji-散",
+  "kanji": "散",
+  "english": "scatter"
+ },
+ {
+  "id": "kanji-塩",
+  "kanji": "塩",
+  "english": "salt"
+ },
+ {
+  "id": "kanji-仕",
+  "kanji": "仕",
+  "english": "serve, do"
+ },
+ {
+  "id": "kanji-事",
+  "kanji": "事",
+  "english": "thing, matter"
+ },
+ {
+  "id": "kanji-辞",
+  "kanji": "辞",
+  "english": "word, resign"
+ },
+ {
+  "id": "kanji-静",
+  "kanji": "静",
+  "english": "quiet"
+ },
+ {
+  "id": "kanji-質",
+  "kanji": "質",
+  "english": "quality, question"
+ },
+ {
+  "id": "kanji-問",
+  "kanji": "問",
+  "english": "question, problem"
+ },
+ {
+  "id": "kanji-自",
+  "kanji": "自",
+  "english": "self"
+ },
+ {
+  "id": "kanji-転",
+  "kanji": "転",
+  "english": "turn, roll"
+ },
+ {
+  "id": "kanji-動",
+  "kanji": "動",
+  "english": "move"
+ },
+ {
+  "id": "kanji-死",
+  "kanji": "死",
+  "english": "death, die"
+ },
+ {
+  "id": "kanji-引",
+  "kanji": "引",
+  "english": "pull"
+ },
+ {
+  "id": "kanji-閉",
+  "kanji": "閉",
+  "english": "close, shut"
+ },
+ {
+  "id": "kanji-締",
+  "kanji": "締",
+  "english": "tighten, tie"
+ },
+ {
+  "id": "kanji-写",
+  "kanji": "写",
+  "english": "copy, photograph"
+ },
+ {
+  "id": "kanji-真",
+  "kanji": "真",
+  "english": "true, real"
+ },
+ {
+  "id": "kanji-授",
+  "kanji": "授",
+  "english": "teach, give"
+ },
+ {
+  "id": "kanji-業",
+  "kanji": "業",
+  "english": "work, business"
+ },
+ {
+  "id": "kanji-宿",
+  "kanji": "宿",
+  "english": "lodging, inn"
+ },
+ {
+  "id": "kanji-題",
+  "kanji": "題",
+  "english": "topic, title"
+ },
+ {
+  "id": "kanji-丈",
+  "kanji": "丈",
+  "english": "length, sturdy"
+ },
+ {
+  "id": "kanji-夫",
+  "kanji": "夫",
+  "english": "husband, man"
+ },
+ {
+  "id": "kanji-堂",
+  "kanji": "堂",
+  "english": "hall"
+ },
+ {
+  "id": "kanji-知",
+  "kanji": "知",
+  "english": "know"
+ },
+ {
+  "id": "kanji-吸",
+  "kanji": "吸",
+  "english": "suck, inhale"
+ },
+ {
+  "id": "kanji-好",
+  "kanji": "好",
+  "english": "like, fond"
+ },
+ {
+  "id": "kanji-涼",
+  "kanji": "涼",
+  "english": "cool, refreshing"
+ },
+ {
+  "id": "kanji-住",
+  "kanji": "住",
+  "english": "live, dwell"
+ },
+ {
+  "id": "kanji-座",
+  "kanji": "座",
+  "english": "sit, seat"
+ },
+ {
+  "id": "kanji-背",
+  "kanji": "背",
+  "english": "back, height"
+ },
+ {
+  "id": "kanji-徒",
+  "kanji": "徒",
+  "english": "follower, on foot"
+ },
+ {
+  "id": "kanji-広",
+  "kanji": "広",
+  "english": "wide, broad"
+ },
+ {
+  "id": "kanji-狭",
+  "kanji": "狭",
+  "english": "narrow"
+ },
+ {
+  "id": "kanji-濯",
+  "kanji": "濯",
+  "english": "wash, rinse"
+ },
+ {
+  "id": "kanji-全",
+  "kanji": "全",
+  "english": "whole, all"
+ },
+ {
+  "id": "kanji-部",
+  "kanji": "部",
+  "english": "part, section"
+ },
+ {
+  "id": "kanji-掃",
+  "kanji": "掃",
+  "english": "sweep"
+ },
+ {
+  "id": "kanji-除",
+  "kanji": "除",
+  "english": "remove"
+ },
+ {
+  "id": "kanji-使",
+  "kanji": "使",
+  "english": "use"
+ },
+ {
+  "id": "kanji-台",
+  "kanji": "台",
+  "english": "stand, platform"
+ },
+ {
+  "id": "kanji-所",
+  "kanji": "所",
+  "english": "place"
+ },
+ {
+  "id": "kanji-建",
+  "kanji": "建",
+  "english": "build"
+ },
+ {
+  "id": "kanji-頼",
+  "kanji": "頼",
+  "english": "request, rely on"
+ },
+ {
+  "id": "kanji-卵",
+  "kanji": "卵",
+  "english": "egg"
+ },
+ {
+  "id": "kanji-誰",
+  "kanji": "誰",
+  "english": "who"
+ },
+ {
+  "id": "kanji-誕",
+  "kanji": "誕",
+  "english": "birth"
+ },
+ {
+  "id": "kanji-近",
+  "kanji": "近",
+  "english": "near"
+ },
+ {
+  "id": "kanji-違",
+  "kanji": "違",
+  "english": "differ"
+ },
+ {
+  "id": "kanji-地",
+  "kanji": "地",
+  "english": "ground, earth"
+ },
+ {
+  "id": "kanji-鉄",
+  "kanji": "鉄",
+  "english": "iron"
+ },
+ {
+  "id": "kanji-図",
+  "kanji": "図",
+  "english": "map, drawing"
+ },
+ {
+  "id": "kanji-疲",
+  "kanji": "疲",
+  "english": "tired"
+ },
+ {
+  "id": "kanji-次",
+  "kanji": "次",
+  "english": "next"
+ },
+ {
+  "id": "kanji-机",
+  "kanji": "机",
+  "english": "desk"
+ },
+ {
+  "id": "kanji-勤",
+  "kanji": "勤",
+  "english": "work, serve"
+ },
+ {
+  "id": "kanji-冷",
+  "kanji": "冷",
+  "english": "cold, cool"
+ },
+ {
+  "id": "kanji-強",
+  "kanji": "強",
+  "english": "strong"
+ },
+ {
+  "id": "kanji-戸",
+  "kanji": "戸",
+  "english": "door"
+ },
+ {
+  "id": "kanji-遠",
+  "kanji": "遠",
+  "english": "far, distant"
+ },
+ {
+  "id": "kanji-計",
+  "kanji": "計",
+  "english": "measure, plan"
+ },
+ {
+  "id": "kanji-隣",
+  "kanji": "隣",
+  "english": "neighbour, next to"
+ },
+ {
+  "id": "kanji-飛",
+  "kanji": "飛",
+  "english": "fly"
+ },
+ {
+  "id": "kanji-止",
+  "kanji": "止",
+  "english": "stop"
+ },
+ {
+  "id": "kanji-達",
+  "kanji": "達",
+  "english": "reach, plural for people"
+ },
+ {
+  "id": "kanji-鳥",
+  "kanji": "鳥",
+  "english": "bird"
+ },
+ {
+  "id": "kanji-取",
+  "kanji": "取",
+  "english": "take"
+ },
+ {
+  "id": "kanji-撮",
+  "kanji": "撮",
+  "english": "take a photo"
+ },
+ {
+  "id": "kanji-鳴",
+  "kanji": "鳴",
+  "english": "cry, chirp"
+ },
+ {
+  "id": "kanji-無",
+  "kanji": "無",
+  "english": "nothing, without"
+ },
+ {
+  "id": "kanji-夏",
+  "kanji": "夏",
+  "english": "summer"
+ },
+ {
+  "id": "kanji-習",
+  "kanji": "習",
+  "english": "learn"
+ },
+ {
+  "id": "kanji-並",
+  "kanji": "並",
+  "english": "line up, row"
+ },
+ {
+  "id": "kanji-賑",
+  "kanji": "賑",
+  "english": "bustling, lively"
+ },
+ {
+  "id": "kanji-荷",
+  "kanji": "荷",
+  "english": "load, baggage"
+ },
+ {
+  "id": "kanji-脱",
+  "kanji": "脱",
+  "english": "take off, remove"
+ },
+ {
+  "id": "kanji-温",
+  "kanji": "温",
+  "english": "warm"
+ },
+ {
+  "id": "kanji-猫",
+  "kanji": "猫",
+  "english": "cat"
+ },
+ {
+  "id": "kanji-寝",
+  "kanji": "寝",
+  "english": "sleep, lie down"
+ },
+ {
+  "id": "kanji-登",
+  "kanji": "登",
+  "english": "climb"
+ },
+ {
+  "id": "kanji-乗",
+  "kanji": "乗",
+  "english": "ride"
+ },
+ {
+  "id": "kanji-歯",
+  "kanji": "歯",
+  "english": "tooth"
+ },
+ {
+  "id": "kanji-灰",
+  "kanji": "灰",
+  "english": "ash"
+ },
+ {
+  "id": "kanji-箱",
+  "kanji": "箱",
+  "english": "box"
+ },
+ {
+  "id": "kanji-橋",
+  "kanji": "橋",
+  "english": "bridge"
+ },
+ {
+  "id": "kanji-始",
+  "kanji": "始",
+  "english": "begin"
+ },
+ {
+  "id": "kanji-初",
+  "kanji": "初",
+  "english": "first"
+ },
+ {
+  "id": "kanji-走",
+  "kanji": "走",
+  "english": "run"
+ },
+ {
+  "id": "kanji-歳",
+  "kanji": "歳",
+  "english": "age, years old"
+ },
+ {
+  "id": "kanji-働",
+  "kanji": "働",
+  "english": "work"
+ },
+ {
+  "id": "kanji-鼻",
+  "kanji": "鼻",
+  "english": "nose"
+ },
+ {
+  "id": "kanji-早",
+  "kanji": "早",
+  "english": "early"
+ },
+ {
+  "id": "kanji-速",
+  "kanji": "速",
+  "english": "fast"
+ },
+ {
+  "id": "kanji-春",
+  "kanji": "春",
+  "english": "spring"
+ },
+ {
+  "id": "kanji-貼",
+  "kanji": "貼",
+  "english": "stick, paste"
+ },
+ {
+  "id": "kanji-晴",
+  "kanji": "晴",
+  "english": "clear weather"
+ },
+ {
+  "id": "kanji-号",
+  "kanji": "号",
+  "english": "number, issue"
+ },
+ {
+  "id": "kanji-弾",
+  "kanji": "弾",
+  "english": "play (an instrument), bullet"
+ },
+ {
+  "id": "kanji-低",
+  "kanji": "低",
+  "english": "low"
+ },
+ {
+  "id": "kanji-機",
+  "kanji": "機",
+  "english": "machine"
+ },
+ {
+  "id": "kanji-暇",
+  "kanji": "暇",
+  "english": "free time"
+ },
+ {
+  "id": "kanji-病",
+  "kanji": "病",
+  "english": "illness"
+ },
+ {
+  "id": "kanji-院",
+  "kanji": "院",
+  "english": "institution"
+ },
+ {
+  "id": "kanji-昼",
+  "kanji": "昼",
+  "english": "noon, daytime"
+ },
+ {
+  "id": "kanji-封",
+  "kanji": "封",
+  "english": "seal"
+ },
+ {
+  "id": "kanji-筒",
+  "kanji": "筒",
+  "english": "tube"
+ },
+ {
+  "id": "kanji-吹",
+  "kanji": "吹",
+  "english": "blow"
+ },
+ {
+  "id": "kanji-服",
+  "kanji": "服",
+  "english": "clothes"
+ },
+ {
+  "id": "kanji-豚",
+  "kanji": "豚",
+  "english": "pig, pork"
+ },
+ {
+  "id": "kanji-太",
+  "kanji": "太",
+  "english": "fat, thick"
+ },
+ {
+  "id": "kanji-冬",
+  "kanji": "冬",
+  "english": "winter"
+ },
+ {
+  "id": "kanji-章",
+  "kanji": "章",
+  "english": "chapter, badge"
+ },
+ {
+  "id": "kanji-屋",
+  "kanji": "屋",
+  "english": "shop, house"
+ },
+ {
+  "id": "kanji-辺",
+  "kanji": "辺",
+  "english": "area, vicinity"
+ },
+ {
+  "id": "kanji-勉",
+  "kanji": "勉",
+  "english": "effort"
+ },
+ {
+  "id": "kanji-便",
+  "kanji": "便",
+  "english": "convenience, mail"
+ },
+ {
+  "id": "kanji-利",
+  "kanji": "利",
+  "english": "profit, advantage"
+ },
+ {
+  "id": "kanji-帽",
+  "kanji": "帽",
+  "english": "cap, hat"
+ },
+ {
+  "id": "kanji-欲",
+  "kanji": "欲",
+  "english": "want, desire"
+ },
+ {
+  "id": "kanji-細",
+  "kanji": "細",
+  "english": "thin, fine"
+ },
+ {
+  "id": "kanji-棚",
+  "kanji": "棚",
+  "english": "shelf"
+ },
+ {
+  "id": "kanji-曲",
+  "kanji": "曲",
+  "english": "bend, music"
+ },
+ {
+  "id": "kanji-町",
+  "kanji": "町",
+  "english": "town"
+ },
+ {
+  "id": "kanji-待",
+  "kanji": "待",
+  "english": "wait"
+ },
+ {
+  "id": "kanji-窓",
+  "kanji": "窓",
+  "english": "window"
+ },
+ {
+  "id": "kanji-丸",
+  "kanji": "丸",
+  "english": "round, circle"
+ },
+ {
+  "id": "kanji-磨",
+  "kanji": "磨",
+  "english": "polish"
+ },
+ {
+  "id": "kanji-短",
+  "kanji": "短",
+  "english": "short"
+ },
+ {
+  "id": "kanji-緑",
+  "kanji": "緑",
+  "english": "green"
+ },
+ {
+  "id": "kanji-皆",
+  "kanji": "皆",
+  "english": "everyone, all"
+ },
+ {
+  "id": "kanji-観",
+  "kanji": "観",
+  "english": "view, watch"
+ },
+ {
+  "id": "kanji-向",
+  "kanji": "向",
+  "english": "facing, beyond"
+ },
+ {
+  "id": "kanji-難",
+  "kanji": "難",
+  "english": "difficult"
+ },
+ {
+  "id": "kanji-村",
+  "kanji": "村",
+  "english": "village"
+ },
+ {
+  "id": "kanji-眼",
+  "kanji": "眼",
+  "english": "eye, eyeball"
+ },
+ {
+  "id": "kanji-鏡",
+  "kanji": "鏡",
+  "english": "mirror"
+ },
+ {
+  "id": "kanji-度",
+  "kanji": "度",
+  "english": "degree, time"
+ },
+ {
+  "id": "kanji-持",
+  "kanji": "持",
+  "english": "hold, have"
+ },
+ {
+  "id": "kanji-門",
+  "kanji": "門",
+  "english": "gate"
+ },
+ {
+  "id": "kanji-野",
+  "kanji": "野",
+  "english": "field, plain"
+ },
+ {
+  "id": "kanji-菜",
+  "kanji": "菜",
+  "english": "vegetable, greens"
+ },
+ {
+  "id": "kanji-易",
+  "kanji": "易",
+  "english": "easy"
+ },
+ {
+  "id": "kanji-夕",
+  "kanji": "夕",
+  "english": "evening"
+ },
+ {
+  "id": "kanji-郵",
+  "kanji": "郵",
+  "english": "mail"
+ },
+ {
+  "id": "kanji-局",
+  "kanji": "局",
+  "english": "office, bureau"
+ },
+ {
+  "id": "kanji-夜",
+  "kanji": "夜",
+  "english": "night"
+ },
+ {
+  "id": "kanji-有",
+  "kanji": "有",
+  "english": "have, exist"
+ },
+ {
+  "id": "kanji-雪",
+  "kanji": "雪",
+  "english": "snow"
+ },
+ {
+  "id": "kanji-洋",
+  "kanji": "洋",
+  "english": "ocean, Western"
+ },
+ {
+  "id": "kanji-横",
+  "kanji": "横",
+  "english": "side, horizontal"
+ },
+ {
+  "id": "kanji-呼",
+  "kanji": "呼",
+  "english": "call"
+ },
+ {
+  "id": "kanji-弱",
+  "kanji": "弱",
+  "english": "weak"
+ },
+ {
+  "id": "kanji-留",
+  "kanji": "留",
+  "english": "stay, keep"
+ },
+ {
+  "id": "kanji-両",
+  "kanji": "両",
+  "english": "both"
+ },
+ {
+  "id": "kanji-親",
+  "kanji": "親",
+  "english": "parent, relative"
+ },
+ {
+  "id": "kanji-料",
+  "kanji": "料",
+  "english": "fee, material"
+ },
+ {
+  "id": "kanji-理",
+  "kanji": "理",
+  "english": "reason, logic"
+ },
+ {
+  "id": "kanji-旅",
+  "kanji": "旅",
+  "english": "travel, trip"
+ },
+ {
+  "id": "kanji-零",
+  "kanji": "零",
+  "english": "zero"
+ },
+ {
+  "id": "kanji-蔵",
+  "kanji": "蔵",
+  "english": "storehouse"
+ },
+ {
+  "id": "kanji-庫",
+  "kanji": "庫",
+  "english": "warehouse, storage"
+ },
+ {
+  "id": "kanji-練",
+  "kanji": "練",
+  "english": "practise, train"
+ },
+ {
+  "id": "kanji-廊",
+  "kanji": "廊",
+  "english": "corridor"
+ },
+ {
+  "id": "kanji-若",
+  "kanji": "若",
+  "english": "young"
+ },
+ {
+  "id": "kanji-忘",
+  "kanji": "忘",
+  "english": "forget"
+ },
+ {
+  "id": "kanji-私",
+  "kanji": "私",
+  "english": "I, private"
+ },
+ {
+  "id": "kanji-渡",
+  "kanji": "渡",
+  "english": "cross, hand over"
+ },
+ {
+  "id": "kanji-悪",
+  "kanji": "悪",
+  "english": "bad"
  }
 ]

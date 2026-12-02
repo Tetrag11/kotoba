@@ -2004,5 +2004,4122 @@
    "police officer",
    "cop"
   ]
+ },
+ {
+  "id": "n5-219",
+  "page": 12,
+  "kanji": "今朝",
+  "kana": "けさ",
+  "english": "this morning"
+ },
+ {
+  "id": "n5-220",
+  "page": 12,
+  "kanji": "消す",
+  "kana": "けす",
+  "english": "to erase, to turn off power"
+ },
+ {
+  "id": "n5-221",
+  "page": 12,
+  "kanji": "結構",
+  "kana": "けっこう",
+  "english": "splendid, enough"
+ },
+ {
+  "id": "n5-222",
+  "page": 12,
+  "kanji": "結婚",
+  "kana": "けっこん",
+  "english": "marriage",
+  "accept": [
+   "wedding",
+   "marry"
+  ]
+ },
+ {
+  "id": "n5-223",
+  "page": 12,
+  "kanji": "月曜日",
+  "kana": "げつようび",
+  "english": "Monday"
+ },
+ {
+  "id": "n5-224",
+  "page": 12,
+  "kanji": "玄関",
+  "kana": "げんかん",
+  "english": "entry hall"
+ },
+ {
+  "id": "n5-225",
+  "page": 12,
+  "kanji": "元気",
+  "kana": "げんき",
+  "english": "health, vitality",
+  "accept": [
+   "healthy",
+   "fine",
+   "well",
+   "energetic"
+  ]
+ },
+ {
+  "id": "n5-226",
+  "page": 12,
+  "kanji": "五",
+  "kana": "ご",
+  "english": "five",
+  "accept": [
+   "5"
+  ]
+ },
+ {
+  "id": "n5-227",
+  "page": 12,
+  "kanji": "公園",
+  "kana": "こうえん",
+  "english": "park"
+ },
+ {
+  "id": "n5-228",
+  "page": 12,
+  "kanji": "交差点",
+  "kana": "こうさてん",
+  "english": "intersection"
+ },
+ {
+  "id": "n5-229",
+  "page": 12,
+  "kanji": "紅茶",
+  "kana": "こうちゃ",
+  "english": "black tea",
+  "accept": [
+   "tea",
+   "english tea"
+  ]
+ },
+ {
+  "id": "n5-230",
+  "page": 12,
+  "kanji": "交番",
+  "kana": "こうばん",
+  "english": "police box",
+  "accept": [
+   "police station"
+  ]
+ },
+ {
+  "id": "n5-231",
+  "page": 12,
+  "kanji": "声",
+  "kana": "こえ",
+  "english": "voice"
+ },
+ {
+  "id": "n5-232",
+  "page": 12,
+  "kanji": "",
+  "kana": "コート",
+  "english": "coat, tennis court",
+  "accept": [
+   "court"
+  ]
+ },
+ {
+  "id": "n5-233",
+  "page": 12,
+  "kanji": "",
+  "kana": "コーヒー",
+  "english": "coffee"
+ },
+ {
+  "id": "n5-234",
+  "page": 12,
+  "kanji": "",
+  "kana": "ここ",
+  "english": "here"
+ },
+ {
+  "id": "n5-235",
+  "page": 12,
+  "kanji": "午後",
+  "kana": "ごご",
+  "english": "afternoon",
+  "accept": [
+   "pm",
+   "p.m."
+  ]
+ },
+ {
+  "id": "n5-236",
+  "page": 12,
+  "kanji": "九日",
+  "kana": "ここのか",
+  "english": "nine days, ninth day",
+  "accept": [
+   "9th",
+   "ninth day"
+  ]
+ },
+ {
+  "id": "n5-237",
+  "page": 12,
+  "kanji": "九つ",
+  "kana": "ここのつ",
+  "english": "nine (things)"
+ },
+ {
+  "id": "n5-238",
+  "page": 12,
+  "kanji": "午前",
+  "kana": "ごぜん",
+  "english": "morning",
+  "accept": [
+   "am",
+   "a.m."
+  ]
+ },
+ {
+  "id": "n5-239",
+  "page": 13,
+  "kanji": "答える",
+  "kana": "こたえる",
+  "english": "to answer",
+  "accept": [
+   "reply"
+  ]
+ },
+ {
+  "id": "n5-240",
+  "page": 13,
+  "kanji": "",
+  "kana": "こちら",
+  "english": "this way, this person"
+ },
+ {
+  "id": "n5-241",
+  "page": 13,
+  "kanji": "",
+  "kana": "こっち",
+  "english": "this way, this person"
+ },
+ {
+  "id": "n5-242",
+  "page": 13,
+  "kanji": "",
+  "kana": "コップ",
+  "english": "a glass"
+ },
+ {
+  "id": "n5-243",
+  "page": 13,
+  "kanji": "今年",
+  "kana": "ことし",
+  "english": "this year"
+ },
+ {
+  "id": "n5-244",
+  "page": 13,
+  "kanji": "言葉",
+  "kana": "ことば",
+  "english": "word, language",
+  "accept": [
+   "words"
+  ]
+ },
+ {
+  "id": "n5-245",
+  "page": 13,
+  "kanji": "子供",
+  "kana": "こども",
+  "english": "child",
+  "accept": [
+   "kid",
+   "children"
+  ]
+ },
+ {
+  "id": "n5-246",
+  "page": 13,
+  "kanji": "",
+  "kana": "この",
+  "english": "this"
+ },
+ {
+  "id": "n5-247",
+  "page": 13,
+  "kanji": "御飯",
+  "kana": "ごはん",
+  "english": "cooked rice, meal"
+ },
+ {
+  "id": "n5-248",
+  "page": 13,
+  "kanji": "",
+  "kana": "コピーする",
+  "english": "to copy",
+  "accept": [
+   "copy"
+  ]
+ },
+ {
+  "id": "n5-249",
+  "page": 13,
+  "kanji": "困る",
+  "kana": "こまる",
+  "english": "to be troubled, to be worried"
+ },
+ {
+  "id": "n5-250",
+  "page": 13,
+  "kanji": "",
+  "kana": "これ",
+  "english": "this"
+ },
+ {
+  "id": "n5-251",
+  "page": 13,
+  "kanji": "今月",
+  "kana": "こんげつ",
+  "english": "this month"
+ },
+ {
+  "id": "n5-252",
+  "page": 13,
+  "kanji": "今週",
+  "kana": "こんしゅう",
+  "english": "this week"
+ },
+ {
+  "id": "n5-253",
+  "page": 13,
+  "kanji": "",
+  "kana": "こんな",
+  "english": "such",
+  "accept": [
+   "like this",
+   "this kind of"
+  ]
+ },
+ {
+  "id": "n5-254",
+  "page": 13,
+  "kanji": "今晩",
+  "kana": "こんばん",
+  "english": "this evening"
+ },
+ {
+  "id": "n5-255",
+  "page": 13,
+  "kanji": "",
+  "kana": "さあ",
+  "english": "well…",
+  "accept": [
+   "come on",
+   "well"
+  ]
+ },
+ {
+  "id": "n5-256",
+  "page": 13,
+  "kanji": "財布",
+  "kana": "さいふ",
+  "english": "wallet",
+  "accept": [
+   "purse"
+  ]
+ },
+ {
+  "id": "n5-257",
+  "page": 13,
+  "kanji": "魚",
+  "kana": "さかな",
+  "english": "fish"
+ },
+ {
+  "id": "n5-258",
+  "page": 13,
+  "kanji": "先",
+  "kana": "さき",
+  "english": "the future, previous",
+  "accept": [
+   "ahead",
+   "tip"
+  ]
+ },
+ {
+  "id": "n5-259",
+  "page": 14,
+  "kanji": "咲く",
+  "kana": "さく",
+  "english": "to bloom"
+ },
+ {
+  "id": "n5-260",
+  "page": 14,
+  "kanji": "作文",
+  "kana": "さくぶん",
+  "english": "composition, writing",
+  "accept": [
+   "essay"
+  ]
+ },
+ {
+  "id": "n5-261",
+  "page": 14,
+  "kanji": "差す",
+  "kana": "さす",
+  "english": "to stretch out hands, to raise an umbrella",
+  "accept": [
+   "raise an umbrella",
+   "put up an umbrella"
+  ]
+ },
+ {
+  "id": "n5-262",
+  "page": 14,
+  "kanji": "雑誌",
+  "kana": "ざっし",
+  "english": "magazine"
+ },
+ {
+  "id": "n5-263",
+  "page": 14,
+  "kanji": "砂糖",
+  "kana": "さとう",
+  "english": "sugar"
+ },
+ {
+  "id": "n5-264",
+  "page": 14,
+  "kanji": "寒い",
+  "kana": "さむい",
+  "english": "cold"
+ },
+ {
+  "id": "n5-265",
+  "page": 14,
+  "kanji": "さ来年",
+  "kana": "さらいねん",
+  "english": "year after next",
+  "accept": [
+   "year after next year"
+  ]
+ },
+ {
+  "id": "n5-266",
+  "page": 14,
+  "kanji": "三",
+  "kana": "さん",
+  "english": "three",
+  "accept": [
+   "3"
+  ]
+ },
+ {
+  "id": "n5-267",
+  "page": 14,
+  "kanji": "散歩する",
+  "kana": "さんぽする",
+  "english": "to stroll"
+ },
+ {
+  "id": "n5-268",
+  "page": 14,
+  "kanji": "四",
+  "kana": "し/よん",
+  "english": "four",
+  "accept": [
+   "4"
+  ]
+ },
+ {
+  "id": "n5-269",
+  "page": 14,
+  "kanji": "塩",
+  "kana": "しお",
+  "english": "salt"
+ },
+ {
+  "id": "n5-270",
+  "page": 14,
+  "kanji": "",
+  "kana": "しかし",
+  "english": "however",
+  "accept": [
+   "but"
+  ]
+ },
+ {
+  "id": "n5-271",
+  "page": 14,
+  "kanji": "時間",
+  "kana": "じかん",
+  "english": "time",
+  "accept": [
+   "hours"
+  ]
+ },
+ {
+  "id": "n5-272",
+  "page": 14,
+  "kanji": "仕事",
+  "kana": "しごと",
+  "english": "job",
+  "accept": [
+   "work"
+  ]
+ },
+ {
+  "id": "n5-273",
+  "page": 14,
+  "kanji": "辞書",
+  "kana": "じしょ",
+  "english": "dictionary"
+ },
+ {
+  "id": "n5-274",
+  "page": 14,
+  "kanji": "静か",
+  "kana": "しずか",
+  "english": "quiet",
+  "accept": [
+   "silent",
+   "calm"
+  ]
+ },
+ {
+  "id": "n5-275",
+  "page": 14,
+  "kanji": "下",
+  "kana": "した",
+  "english": "below",
+  "accept": [
+   "under",
+   "down",
+   "beneath"
+  ]
+ },
+ {
+  "id": "n5-276",
+  "page": 14,
+  "kanji": "七",
+  "kana": "しち/なな",
+  "english": "seven",
+  "accept": [
+   "7"
+  ]
+ },
+ {
+  "id": "n5-277",
+  "page": 14,
+  "kanji": "質問",
+  "kana": "しつもん",
+  "english": "question"
+ },
+ {
+  "id": "n5-278",
+  "page": 14,
+  "kanji": "自転車",
+  "kana": "じてんしゃ",
+  "english": "bicycle"
+ },
+ {
+  "id": "n5-279",
+  "page": 15,
+  "kanji": "自動車",
+  "kana": "じどうしゃ",
+  "english": "automobile"
+ },
+ {
+  "id": "n5-280",
+  "page": 15,
+  "kanji": "死ぬ",
+  "kana": "しぬ",
+  "english": "to die",
+  "accept": [
+   "pass away"
+  ]
+ },
+ {
+  "id": "n5-281",
+  "page": 15,
+  "kanji": "字引",
+  "kana": "じびき",
+  "english": "dictionary"
+ },
+ {
+  "id": "n5-282",
+  "page": 15,
+  "kanji": "自分",
+  "kana": "じぶん",
+  "english": "oneself"
+ },
+ {
+  "id": "n5-283",
+  "page": 15,
+  "kanji": "閉まる",
+  "kana": "しまる",
+  "english": "to close, to be closed",
+  "accept": [
+   "shut",
+   "be shut",
+   "to be shut"
+  ]
+ },
+ {
+  "id": "n5-284",
+  "page": 15,
+  "kanji": "閉める",
+  "kana": "しめる",
+  "english": "to close something",
+  "accept": [
+   "shut"
+  ]
+ },
+ {
+  "id": "n5-285",
+  "page": 15,
+  "kanji": "締める",
+  "kana": "しめる",
+  "english": "to tie",
+  "accept": [
+   "fasten",
+   "tighten"
+  ]
+ },
+ {
+  "id": "n5-286",
+  "page": 15,
+  "kanji": "",
+  "kana": "じゃ/じゃあ",
+  "english": "well then…",
+  "accept": [
+   "well",
+   "then"
+  ]
+ },
+ {
+  "id": "n5-287",
+  "page": 15,
+  "kanji": "写真",
+  "kana": "しゃしん",
+  "english": "photograph",
+  "accept": [
+   "photo",
+   "picture"
+  ]
+ },
+ {
+  "id": "n5-288",
+  "page": 15,
+  "kanji": "",
+  "kana": "シャツ",
+  "english": "shirt"
+ },
+ {
+  "id": "n5-289",
+  "page": 15,
+  "kanji": "",
+  "kana": "シャワー",
+  "english": "shower"
+ },
+ {
+  "id": "n5-290",
+  "page": 15,
+  "kanji": "十",
+  "kana": "じゅう/とお",
+  "english": "ten",
+  "accept": [
+   "10"
+  ]
+ },
+ {
+  "id": "n5-291",
+  "page": 15,
+  "kanji": "授業",
+  "kana": "じゅぎょう",
+  "english": "lesson, class work",
+  "accept": [
+   "class",
+   "lesson",
+   "lecture"
+  ]
+ },
+ {
+  "id": "n5-292",
+  "page": 15,
+  "kanji": "宿題",
+  "kana": "しゅくだい",
+  "english": "homework"
+ },
+ {
+  "id": "n5-293",
+  "page": 15,
+  "kanji": "上手",
+  "kana": "じょうず",
+  "english": "skillful",
+  "accept": [
+   "good at",
+   "skilled",
+   "skillful"
+  ]
+ },
+ {
+  "id": "n5-294",
+  "page": 15,
+  "kanji": "丈夫",
+  "kana": "じょうぶ",
+  "english": "strong, durable",
+  "accept": [
+   "sturdy",
+   "healthy",
+   "robust"
+  ]
+ },
+ {
+  "id": "n5-295",
+  "page": 15,
+  "kanji": "",
+  "kana": "しょうゆ",
+  "english": "soy sauce"
+ },
+ {
+  "id": "n5-296",
+  "page": 15,
+  "kanji": "食堂",
+  "kana": "しょくどう",
+  "english": "dining hall",
+  "accept": [
+   "cafeteria",
+   "canteen"
+  ]
+ },
+ {
+  "id": "n5-297",
+  "page": 15,
+  "kanji": "知る",
+  "kana": "しる",
+  "english": "to know"
+ },
+ {
+  "id": "n5-298",
+  "page": 15,
+  "kanji": "白",
+  "kana": "しろ",
+  "english": "white"
+ },
+ {
+  "id": "n5-299",
+  "page": 16,
+  "kanji": "白い",
+  "kana": "しろい",
+  "english": "white"
+ },
+ {
+  "id": "n5-300",
+  "page": 16,
+  "kanji": "新聞",
+  "kana": "しんぶん",
+  "english": "newspaper"
+ },
+ {
+  "id": "n5-301",
+  "page": 16,
+  "kanji": "水曜日",
+  "kana": "すいようび",
+  "english": "Wednesday"
+ },
+ {
+  "id": "n5-302",
+  "page": 16,
+  "kanji": "吸う",
+  "kana": "すう",
+  "english": "to smoke, to suck",
+  "accept": [
+   "smoke",
+   "suck",
+   "inhale"
+  ]
+ },
+ {
+  "id": "n5-303",
+  "page": 16,
+  "kanji": "",
+  "kana": "スカート",
+  "english": "skirt"
+ },
+ {
+  "id": "n5-304",
+  "page": 16,
+  "kanji": "好き",
+  "kana": "すき",
+  "english": "liked, to like",
+  "accept": [
+   "like",
+   "favourite",
+   "favorite"
+  ]
+ },
+ {
+  "id": "n5-305",
+  "page": 16,
+  "kanji": "少ない",
+  "kana": "すくない",
+  "english": "a few",
+  "accept": [
+   "few",
+   "not many"
+  ]
+ },
+ {
+  "id": "n5-306",
+  "page": 16,
+  "kanji": "",
+  "kana": "すぐに",
+  "english": "instantly",
+  "accept": [
+   "right away",
+   "immediately",
+   "soon"
+  ]
+ },
+ {
+  "id": "n5-307",
+  "page": 16,
+  "kanji": "少し",
+  "kana": "すこし",
+  "english": "a little, a few",
+  "accept": [
+   "little",
+   "a bit",
+   "some"
+  ]
+ },
+ {
+  "id": "n5-308",
+  "page": 16,
+  "kanji": "涼しい",
+  "kana": "すずしい",
+  "english": "cool, refreshing"
+ },
+ {
+  "id": "n5-309",
+  "page": 16,
+  "kanji": "",
+  "kana": "ストーブ",
+  "english": "heater",
+  "accept": [
+   "stove"
+  ]
+ },
+ {
+  "id": "n5-310",
+  "page": 16,
+  "kanji": "",
+  "kana": "スプーン",
+  "english": "spoon"
+ },
+ {
+  "id": "n5-311",
+  "page": 16,
+  "kanji": "",
+  "kana": "スポーツ",
+  "english": "sport"
+ },
+ {
+  "id": "n5-312",
+  "page": 16,
+  "kanji": "",
+  "kana": "ズボン",
+  "english": "trousers",
+  "accept": [
+   "pants"
+  ]
+ },
+ {
+  "id": "n5-313",
+  "page": 16,
+  "kanji": "住む",
+  "kana": "すむ",
+  "english": "to live in",
+  "accept": [
+   "live",
+   "reside"
+  ]
+ },
+ {
+  "id": "n5-314",
+  "page": 16,
+  "kanji": "",
+  "kana": "スリッパ",
+  "english": "slippers"
+ },
+ {
+  "id": "n5-315",
+  "page": 16,
+  "kanji": "",
+  "kana": "する",
+  "english": "to do"
+ },
+ {
+  "id": "n5-316",
+  "page": 16,
+  "kanji": "座る",
+  "kana": "すわる",
+  "english": "to sit"
+ },
+ {
+  "id": "n5-317",
+  "page": 16,
+  "kanji": "背",
+  "kana": "せ",
+  "english": "height, stature",
+  "accept": [
+   "back",
+   "height"
+  ]
+ },
+ {
+  "id": "n5-318",
+  "page": 16,
+  "kanji": "生徒",
+  "kana": "せいと",
+  "english": "pupil",
+  "accept": [
+   "student"
+  ]
+ },
+ {
+  "id": "n5-319",
+  "page": 17,
+  "kanji": "",
+  "kana": "セーター",
+  "english": "sweater, jumper",
+  "accept": [
+   "jumper"
+  ]
+ },
+ {
+  "id": "n5-320",
+  "page": 17,
+  "kanji": "",
+  "kana": "せっけん",
+  "english": "soap"
+ },
+ {
+  "id": "n5-321",
+  "page": 17,
+  "kanji": "背広",
+  "kana": "せびろ",
+  "english": "business suit",
+  "accept": [
+   "suit"
+  ]
+ },
+ {
+  "id": "n5-322",
+  "page": 17,
+  "kanji": "狭い",
+  "kana": "せまい",
+  "english": "narrow"
+ },
+ {
+  "id": "n5-323",
+  "page": 17,
+  "kanji": "",
+  "kana": "ゼロ",
+  "english": "zero",
+  "accept": [
+   "0"
+  ]
+ },
+ {
+  "id": "n5-324",
+  "page": 17,
+  "kanji": "千",
+  "kana": "せん",
+  "english": "thousand",
+  "accept": [
+   "1000",
+   "1,000"
+  ]
+ },
+ {
+  "id": "n5-325",
+  "page": 17,
+  "kanji": "先月",
+  "kana": "せんげつ",
+  "english": "last month"
+ },
+ {
+  "id": "n5-326",
+  "page": 17,
+  "kanji": "先週",
+  "kana": "せんしゅう",
+  "english": "last week"
+ },
+ {
+  "id": "n5-327",
+  "page": 17,
+  "kanji": "先生",
+  "kana": "せんせい",
+  "english": "teacher, doctor",
+  "accept": [
+   "doctor",
+   "sensei"
+  ]
+ },
+ {
+  "id": "n5-328",
+  "page": 17,
+  "kanji": "洗濯",
+  "kana": "せんたく",
+  "english": "washing",
+  "accept": [
+   "laundry"
+  ]
+ },
+ {
+  "id": "n5-329",
+  "page": 17,
+  "kanji": "全部",
+  "kana": "ぜんぶ",
+  "english": "all",
+  "accept": [
+   "everything",
+   "the whole"
+  ]
+ },
+ {
+  "id": "n5-330",
+  "page": 17,
+  "kanji": "掃除する",
+  "kana": "そうじする",
+  "english": "to clean, to sweep",
+  "accept": [
+   "clean",
+   "sweep",
+   "cleaning"
+  ]
+ },
+ {
+  "id": "n5-331",
+  "page": 17,
+  "kanji": "",
+  "kana": "そうして/そして",
+  "english": "and",
+  "accept": [
+   "and then"
+  ]
+ },
+ {
+  "id": "n5-332",
+  "page": 17,
+  "kanji": "",
+  "kana": "そこ",
+  "english": "that place",
+  "accept": [
+   "there"
+  ]
+ },
+ {
+  "id": "n5-333",
+  "page": 17,
+  "kanji": "",
+  "kana": "そちら",
+  "english": "over there",
+  "accept": [
+   "that way",
+   "there"
+  ]
+ },
+ {
+  "id": "n5-334",
+  "page": 17,
+  "kanji": "",
+  "kana": "そっち",
+  "english": "over there",
+  "accept": [
+   "that way",
+   "there"
+  ]
+ },
+ {
+  "id": "n5-335",
+  "page": 17,
+  "kanji": "外",
+  "kana": "そと",
+  "english": "outside"
+ },
+ {
+  "id": "n5-336",
+  "page": 17,
+  "kanji": "",
+  "kana": "その",
+  "english": "that"
+ },
+ {
+  "id": "n5-337",
+  "page": 17,
+  "kanji": "",
+  "kana": "そば",
+  "english": "near, beside",
+  "accept": [
+   "beside",
+   "near"
+  ]
+ },
+ {
+  "id": "n5-338",
+  "page": 17,
+  "kanji": "空",
+  "kana": "そら",
+  "english": "sky"
+ },
+ {
+  "id": "n5-339",
+  "page": 18,
+  "kanji": "",
+  "kana": "それ",
+  "english": "that"
+ },
+ {
+  "id": "n5-340",
+  "page": 18,
+  "kanji": "",
+  "kana": "それから",
+  "english": "after that",
+  "accept": [
+   "and then"
+  ]
+ },
+ {
+  "id": "n5-341",
+  "page": 18,
+  "kanji": "",
+  "kana": "それでは",
+  "english": "well then, in that case"
+ },
+ {
+  "id": "n5-342",
+  "page": 18,
+  "kanji": "大学",
+  "kana": "だいがく",
+  "english": "university",
+  "accept": [
+   "college"
+  ]
+ },
+ {
+  "id": "n5-343",
+  "page": 18,
+  "kanji": "大使館",
+  "kana": "たいしかん",
+  "english": "embassy"
+ },
+ {
+  "id": "n5-344",
+  "page": 18,
+  "kanji": "大丈夫",
+  "kana": "だいじょうぶ",
+  "english": "all right, OK",
+  "accept": [
+   "okay",
+   "ok",
+   "fine",
+   "alright"
+  ]
+ },
+ {
+  "id": "n5-345",
+  "page": 18,
+  "kanji": "大好き",
+  "kana": "だいすき",
+  "english": "to love, to really like",
+  "accept": [
+   "love",
+   "really like"
+  ]
+ },
+ {
+  "id": "n5-346",
+  "page": 18,
+  "kanji": "大切",
+  "kana": "たいせつ",
+  "english": "important",
+  "accept": [
+   "precious",
+   "valuable"
+  ]
+ },
+ {
+  "id": "n5-347",
+  "page": 18,
+  "kanji": "台所",
+  "kana": "だいどころ",
+  "english": "kitchen"
+ },
+ {
+  "id": "n5-348",
+  "page": 18,
+  "kanji": "",
+  "kana": "たいへん",
+  "english": "very, difficult situation",
+  "accept": [
+   "very",
+   "terrible",
+   "hard",
+   "serious"
+  ]
+ },
+ {
+  "id": "n5-350",
+  "page": 18,
+  "kanji": "高い",
+  "kana": "たかい",
+  "english": "tall, expensive"
+ },
+ {
+  "id": "n5-351",
+  "page": 18,
+  "kanji": "",
+  "kana": "たくさん",
+  "english": "many",
+  "accept": [
+   "a lot",
+   "lots",
+   "plenty"
+  ]
+ },
+ {
+  "id": "n5-352",
+  "page": 18,
+  "kanji": "",
+  "kana": "タクシー",
+  "english": "taxi"
+ },
+ {
+  "id": "n5-353",
+  "page": 18,
+  "kanji": "出す",
+  "kana": "だす",
+  "english": "to put out",
+  "accept": [
+   "take out",
+   "put out",
+   "send"
+  ]
+ },
+ {
+  "id": "n5-354",
+  "page": 18,
+  "kanji": "立つ",
+  "kana": "たつ",
+  "english": "to stand"
+ },
+ {
+  "id": "n5-355",
+  "page": 18,
+  "kanji": "",
+  "kana": "たて",
+  "english": "length, height",
+  "accept": [
+   "vertical",
+   "length"
+  ]
+ },
+ {
+  "id": "n5-356",
+  "page": 18,
+  "kanji": "建物",
+  "kana": "たてもの",
+  "english": "building"
+ },
+ {
+  "id": "n5-357",
+  "page": 18,
+  "kanji": "楽しい",
+  "kana": "たのしい",
+  "english": "enjoyable",
+  "accept": [
+   "fun",
+   "pleasant"
+  ]
+ },
+ {
+  "id": "n5-358",
+  "page": 18,
+  "kanji": "頼む",
+  "kana": "たのむ",
+  "english": "to ask",
+  "accept": [
+   "request",
+   "ask a favour",
+   "ask a favor"
+  ]
+ },
+ {
+  "id": "n5-359",
+  "page": 19,
+  "kanji": "",
+  "kana": "たばこ",
+  "english": "tobacco, cigarettes",
+  "accept": [
+   "cigarette",
+   "cigarettes"
+  ]
+ },
+ {
+  "id": "n5-360",
+  "page": 19,
+  "kanji": "",
+  "kana": "たぶん",
+  "english": "probably",
+  "accept": [
+   "maybe",
+   "perhaps"
+  ]
+ },
+ {
+  "id": "n5-361",
+  "page": 19,
+  "kanji": "食べ物",
+  "kana": "たべもの",
+  "english": "food"
+ },
+ {
+  "id": "n5-362",
+  "page": 19,
+  "kanji": "食べる",
+  "kana": "たべる",
+  "english": "to eat"
+ },
+ {
+  "id": "n5-363",
+  "page": 19,
+  "kanji": "卵",
+  "kana": "たまご",
+  "english": "egg",
+  "accept": [
+   "eggs"
+  ]
+ },
+ {
+  "id": "n5-364",
+  "page": 19,
+  "kanji": "誰",
+  "kana": "だれ",
+  "english": "who"
+ },
+ {
+  "id": "n5-365",
+  "page": 19,
+  "kanji": "誰か",
+  "kana": "だれか",
+  "english": "somebody",
+  "accept": [
+   "someone"
+  ]
+ },
+ {
+  "id": "n5-366",
+  "page": 19,
+  "kanji": "誕生日",
+  "kana": "たんじょうび",
+  "english": "birthday",
+  "accept": [
+   "bday"
+  ]
+ },
+ {
+  "id": "n5-367",
+  "page": 19,
+  "kanji": "",
+  "kana": "だんだん",
+  "english": "gradually"
+ },
+ {
+  "id": "n5-368",
+  "page": 19,
+  "kanji": "小さい",
+  "kana": "ちいさい",
+  "english": "little",
+  "accept": [
+   "small"
+  ]
+ },
+ {
+  "id": "n5-369",
+  "page": 19,
+  "kanji": "小さな",
+  "kana": "ちいさな",
+  "english": "little",
+  "accept": [
+   "small"
+  ]
+ },
+ {
+  "id": "n5-370",
+  "page": 19,
+  "kanji": "近い",
+  "kana": "ちかい",
+  "english": "near"
+ },
+ {
+  "id": "n5-371",
+  "page": 19,
+  "kanji": "違う",
+  "kana": "ちがう",
+  "english": "to differ",
+  "accept": [
+   "be different",
+   "be wrong",
+   "wrong"
+  ]
+ },
+ {
+  "id": "n5-372",
+  "page": 19,
+  "kanji": "近く",
+  "kana": "ちかく",
+  "english": "near",
+  "accept": [
+   "nearby",
+   "close by"
+  ]
+ },
+ {
+  "id": "n5-373",
+  "page": 19,
+  "kanji": "地下鉄",
+  "kana": "ちかてつ",
+  "english": "underground train",
+  "accept": [
+   "subway",
+   "metro",
+   "underground"
+  ]
+ },
+ {
+  "id": "n5-374",
+  "page": 19,
+  "kanji": "地図",
+  "kana": "ちず",
+  "english": "map"
+ },
+ {
+  "id": "n5-375",
+  "page": 19,
+  "kanji": "茶色",
+  "kana": "ちゃいろ",
+  "english": "brown"
+ },
+ {
+  "id": "n5-376",
+  "page": 19,
+  "kanji": "",
+  "kana": "ちゃわん",
+  "english": "rice bowl",
+  "accept": [
+   "bowl",
+   "tea bowl"
+  ]
+ },
+ {
+  "id": "n5-377",
+  "page": 19,
+  "kanji": "",
+  "kana": "ちょうど",
+  "english": "exactly",
+  "accept": [
+   "just",
+   "precisely"
+  ]
+ },
+ {
+  "id": "n5-378",
+  "page": 19,
+  "kanji": "",
+  "kana": "ちょっと",
+  "english": "somewhat",
+  "accept": [
+   "a little",
+   "a bit",
+   "just a moment"
+  ]
+ },
+ {
+  "id": "n5-379",
+  "page": 20,
+  "kanji": "一日",
+  "kana": "ついたち",
+  "english": "first of month",
+  "accept": [
+   "1st of the month",
+   "first of the month"
+  ]
+ },
+ {
+  "id": "n5-380",
+  "page": 20,
+  "kanji": "使う",
+  "kana": "つかう",
+  "english": "to use"
+ },
+ {
+  "id": "n5-381",
+  "page": 20,
+  "kanji": "疲れる",
+  "kana": "つかれる",
+  "english": "to get tired",
+  "accept": [
+   "get tired",
+   "be tired"
+  ]
+ },
+ {
+  "id": "n5-382",
+  "page": 20,
+  "kanji": "次",
+  "kana": "つぎ",
+  "english": "next"
+ },
+ {
+  "id": "n5-383",
+  "page": 20,
+  "kanji": "着く",
+  "kana": "つく",
+  "english": "to arrive at",
+  "accept": [
+   "arrive",
+   "reach"
+  ]
+ },
+ {
+  "id": "n5-384",
+  "page": 20,
+  "kanji": "机",
+  "kana": "つくえ",
+  "english": "desk"
+ },
+ {
+  "id": "n5-385",
+  "page": 20,
+  "kanji": "作る",
+  "kana": "つくる",
+  "english": "to make"
+ },
+ {
+  "id": "n5-386",
+  "page": 20,
+  "kanji": "",
+  "kana": "つける",
+  "english": "to turn on",
+  "accept": [
+   "switch on",
+   "attach"
+  ]
+ },
+ {
+  "id": "n5-387",
+  "page": 20,
+  "kanji": "勤める",
+  "kana": "つとめる",
+  "english": "to work for someone",
+  "accept": [
+   "work for",
+   "be employed"
+  ]
+ },
+ {
+  "id": "n5-388",
+  "page": 20,
+  "kanji": "",
+  "kana": "つまらない",
+  "english": "boring",
+  "accept": [
+   "dull",
+   "uninteresting"
+  ]
+ },
+ {
+  "id": "n5-389",
+  "page": 20,
+  "kanji": "冷たい",
+  "kana": "つめたい",
+  "english": "cold to the touch"
+ },
+ {
+  "id": "n5-390",
+  "page": 20,
+  "kanji": "強い",
+  "kana": "つよい",
+  "english": "powerful",
+  "accept": [
+   "strong"
+  ]
+ },
+ {
+  "id": "n5-391",
+  "page": 20,
+  "kanji": "手",
+  "kana": "て",
+  "english": "hand"
+ },
+ {
+  "id": "n5-392",
+  "page": 20,
+  "kanji": "",
+  "kana": "テープ",
+  "english": "tape"
+ },
+ {
+  "id": "n5-393",
+  "page": 20,
+  "kanji": "",
+  "kana": "テーブル",
+  "english": "table"
+ },
+ {
+  "id": "n5-394",
+  "page": 20,
+  "kanji": "",
+  "kana": "テープレコーダー",
+  "english": "tape recorder"
+ },
+ {
+  "id": "n5-395",
+  "page": 20,
+  "kanji": "出かける",
+  "kana": "でかける",
+  "english": "to go out",
+  "accept": [
+   "go out"
+  ]
+ },
+ {
+  "id": "n5-396",
+  "page": 20,
+  "kanji": "手紙",
+  "kana": "てがみ",
+  "english": "letter"
+ },
+ {
+  "id": "n5-397",
+  "page": 20,
+  "kanji": "",
+  "kana": "できる",
+  "english": "to be able to",
+  "accept": [
+   "can",
+   "be able"
+  ]
+ },
+ {
+  "id": "n5-398",
+  "page": 20,
+  "kanji": "出口",
+  "kana": "でぐち",
+  "english": "exit"
+ },
+ {
+  "id": "n5-399",
+  "page": 21,
+  "kanji": "",
+  "kana": "テスト",
+  "english": "test"
+ },
+ {
+  "id": "n5-400",
+  "page": 21,
+  "kanji": "",
+  "kana": "では",
+  "english": "well then"
+ },
+ {
+  "id": "n5-401",
+  "page": 21,
+  "kanji": "",
+  "kana": "デパート",
+  "english": "department store",
+  "accept": [
+   "department store"
+  ]
+ },
+ {
+  "id": "n5-402",
+  "page": 21,
+  "kanji": "",
+  "kana": "でも",
+  "english": "but",
+  "accept": [
+   "however",
+   "even"
+  ]
+ },
+ {
+  "id": "n5-403",
+  "page": 21,
+  "kanji": "出る",
+  "kana": "でる",
+  "english": "to appear, to leave"
+ },
+ {
+  "id": "n5-404",
+  "page": 21,
+  "kanji": "",
+  "kana": "テレビ",
+  "english": "television"
+ },
+ {
+  "id": "n5-405",
+  "page": 21,
+  "kanji": "天気",
+  "kana": "てんき",
+  "english": "weather",
+  "accept": [
+   "the weather"
+  ]
+ },
+ {
+  "id": "n5-406",
+  "page": 21,
+  "kanji": "電気",
+  "kana": "でんき",
+  "english": "electricity, electric light",
+  "accept": [
+   "light",
+   "lights"
+  ]
+ },
+ {
+  "id": "n5-407",
+  "page": 21,
+  "kanji": "電車",
+  "kana": "でんしゃ",
+  "english": "electric train",
+  "accept": [
+   "train"
+  ]
+ },
+ {
+  "id": "n5-408",
+  "page": 21,
+  "kanji": "電話",
+  "kana": "でんわ",
+  "english": "telephone",
+  "accept": [
+   "phone"
+  ]
+ },
+ {
+  "id": "n5-409",
+  "page": 21,
+  "kanji": "戸",
+  "kana": "と",
+  "english": "door (Japanese style)"
+ },
+ {
+  "id": "n5-410",
+  "page": 21,
+  "kanji": "",
+  "kana": "ドア",
+  "english": "door (Western style)"
+ },
+ {
+  "id": "n5-411",
+  "page": 21,
+  "kanji": "",
+  "kana": "トイレ",
+  "english": "toilet",
+  "accept": [
+   "restroom",
+   "bathroom"
+  ]
+ },
+ {
+  "id": "n5-412",
+  "page": 21,
+  "kanji": "",
+  "kana": "どう",
+  "english": "how, in what way",
+  "accept": [
+   "how"
+  ]
+ },
+ {
+  "id": "n5-413",
+  "page": 21,
+  "kanji": "",
+  "kana": "どうして",
+  "english": "for what reason",
+  "accept": [
+   "why"
+  ]
+ },
+ {
+  "id": "n5-414",
+  "page": 21,
+  "kanji": "",
+  "kana": "どうぞ",
+  "english": "please",
+  "accept": [
+   "go ahead",
+   "here you are",
+   "please go ahead"
+  ]
+ },
+ {
+  "id": "n5-415",
+  "page": 21,
+  "kanji": "動物",
+  "kana": "どうぶつ",
+  "english": "animal"
+ },
+ {
+  "id": "n5-416",
+  "page": 21,
+  "kanji": "",
+  "kana": "どうも",
+  "english": "thanks",
+  "accept": [
+   "thank you",
+   "thanks"
+  ]
+ },
+ {
+  "id": "n5-417",
+  "page": 21,
+  "kanji": "遠い",
+  "kana": "とおい",
+  "english": "far",
+  "accept": [
+   "distant"
+  ]
+ },
+ {
+  "id": "n5-418",
+  "page": 21,
+  "kanji": "十日",
+  "kana": "とおか",
+  "english": "ten days, the tenth day",
+  "accept": [
+   "10th",
+   "tenth day"
+  ]
+ },
+ {
+  "id": "n5-419",
+  "page": 22,
+  "kanji": "時々",
+  "kana": "ときどき",
+  "english": "sometimes",
+  "accept": [
+   "occasionally",
+   "now and then"
+  ]
+ },
+ {
+  "id": "n5-420",
+  "page": 22,
+  "kanji": "時計",
+  "kana": "とけい",
+  "english": "watch, clock",
+  "accept": [
+   "clock",
+   "watch"
+  ]
+ },
+ {
+  "id": "n5-421",
+  "page": 22,
+  "kanji": "",
+  "kana": "どこ",
+  "english": "where"
+ },
+ {
+  "id": "n5-422",
+  "page": 22,
+  "kanji": "所",
+  "kana": "ところ",
+  "english": "place",
+  "accept": [
+   "spot",
+   "location"
+  ]
+ },
+ {
+  "id": "n5-423",
+  "page": 22,
+  "kanji": "年",
+  "kana": "とし",
+  "english": "year",
+  "accept": [
+   "age"
+  ]
+ },
+ {
+  "id": "n5-424",
+  "page": 22,
+  "kanji": "図書館",
+  "kana": "としょかん",
+  "english": "library"
+ },
+ {
+  "id": "n5-425",
+  "page": 22,
+  "kanji": "",
+  "kana": "どちら",
+  "english": "which of two"
+ },
+ {
+  "id": "n5-426",
+  "page": 22,
+  "kanji": "",
+  "kana": "どっち",
+  "english": "which",
+  "accept": [
+   "which one"
+  ]
+ },
+ {
+  "id": "n5-427",
+  "page": 22,
+  "kanji": "",
+  "kana": "とても",
+  "english": "very",
+  "accept": [
+   "really",
+   "extremely"
+  ]
+ },
+ {
+  "id": "n5-428",
+  "page": 22,
+  "kanji": "",
+  "kana": "どなた",
+  "english": "who",
+  "accept": [
+   "who"
+  ]
+ },
+ {
+  "id": "n5-429",
+  "page": 22,
+  "kanji": "隣",
+  "kana": "となり",
+  "english": "next door to",
+  "accept": [
+   "neighbour",
+   "neighbor",
+   "next to"
+  ]
+ },
+ {
+  "id": "n5-430",
+  "page": 22,
+  "kanji": "",
+  "kana": "どの",
+  "english": "which"
+ },
+ {
+  "id": "n5-431",
+  "page": 22,
+  "kanji": "飛ぶ",
+  "kana": "とぶ",
+  "english": "to fly, to hop",
+  "accept": [
+   "fly",
+   "jump"
+  ]
+ },
+ {
+  "id": "n5-432",
+  "page": 22,
+  "kanji": "止まる",
+  "kana": "とまる",
+  "english": "to come to a halt",
+  "accept": [
+   "stop"
+  ]
+ },
+ {
+  "id": "n5-433",
+  "page": 22,
+  "kanji": "友達",
+  "kana": "ともだち",
+  "english": "friend",
+  "accept": [
+   "friends"
+  ]
+ },
+ {
+  "id": "n5-434",
+  "page": 22,
+  "kanji": "土曜日",
+  "kana": "どようび",
+  "english": "Saturday"
+ },
+ {
+  "id": "n5-435",
+  "page": 22,
+  "kanji": "鳥",
+  "kana": "とり",
+  "english": "bird"
+ },
+ {
+  "id": "n5-436",
+  "page": 22,
+  "kanji": "とり肉",
+  "kana": "とりにく",
+  "english": "chicken meat",
+  "accept": [
+   "chicken"
+  ]
+ },
+ {
+  "id": "n5-437",
+  "page": 22,
+  "kanji": "取る",
+  "kana": "とる",
+  "english": "to take",
+  "accept": [
+   "get",
+   "grab"
+  ]
+ },
+ {
+  "id": "n5-438",
+  "page": 22,
+  "kanji": "撮る",
+  "kana": "とる",
+  "english": "to take (a photo), to film",
+  "accept": [
+   "take a photo",
+   "take a picture",
+   "photograph",
+   "film"
+  ]
+ },
+ {
+  "id": "n5-439",
+  "page": 23,
+  "kanji": "",
+  "kana": "どれ",
+  "english": "which (of three or more)"
+ },
+ {
+  "id": "n5-440",
+  "page": 23,
+  "kanji": "",
+  "kana": "ナイフ",
+  "english": "knife"
+ },
+ {
+  "id": "n5-441",
+  "page": 23,
+  "kanji": "中",
+  "kana": "なか",
+  "english": "middle"
+ },
+ {
+  "id": "n5-442",
+  "page": 23,
+  "kanji": "長い",
+  "kana": "ながい",
+  "english": "long"
+ },
+ {
+  "id": "n5-443",
+  "page": 23,
+  "kanji": "鳴く",
+  "kana": "なく",
+  "english": "to make an animal sound (chirp, roar, croak)",
+  "accept": [
+   "chirp",
+   "roar",
+   "croak",
+   "sing",
+   "bark",
+   "cry"
+  ]
+ },
+ {
+  "id": "n5-444",
+  "page": 23,
+  "kanji": "無くす",
+  "kana": "なくす",
+  "english": "to lose"
+ },
+ {
+  "id": "n5-445",
+  "page": 23,
+  "kanji": "",
+  "kana": "なぜ",
+  "english": "why"
+ },
+ {
+  "id": "n5-446",
+  "page": 23,
+  "kanji": "夏",
+  "kana": "なつ",
+  "english": "summer"
+ },
+ {
+  "id": "n5-447",
+  "page": 23,
+  "kanji": "夏休み",
+  "kana": "なつやすみ",
+  "english": "summer holiday",
+  "accept": [
+   "summer vacation",
+   "summer break"
+  ]
+ },
+ {
+  "id": "n5-448",
+  "page": 23,
+  "kanji": "",
+  "kana": "など",
+  "english": "et cetera",
+  "accept": [
+   "etc",
+   "and so on"
+  ]
+ },
+ {
+  "id": "n5-449",
+  "page": 23,
+  "kanji": "七つ",
+  "kana": "ななつ",
+  "english": "seven (things)"
+ },
+ {
+  "id": "n5-450",
+  "page": 23,
+  "kanji": "七日",
+  "kana": "なのか",
+  "english": "seven days, the seventh day",
+  "accept": [
+   "7th"
+  ]
+ },
+ {
+  "id": "n5-451",
+  "page": 23,
+  "kanji": "名前",
+  "kana": "なまえ",
+  "english": "name"
+ },
+ {
+  "id": "n5-452",
+  "page": 23,
+  "kanji": "習う",
+  "kana": "ならう",
+  "english": "to learn"
+ },
+ {
+  "id": "n5-453",
+  "page": 23,
+  "kanji": "並ぶ",
+  "kana": "ならぶ",
+  "english": "to line up, to stand in a line",
+  "accept": [
+   "queue"
+  ]
+ },
+ {
+  "id": "n5-454",
+  "page": 23,
+  "kanji": "並べる",
+  "kana": "ならべる",
+  "english": "to line up, to set up",
+  "accept": [
+   "arrange",
+   "line up"
+  ]
+ },
+ {
+  "id": "n5-455",
+  "page": 23,
+  "kanji": "",
+  "kana": "なる",
+  "english": "to become"
+ },
+ {
+  "id": "n5-456",
+  "page": 23,
+  "kanji": "何",
+  "kana": "なん/なに",
+  "english": "what",
+  "accept": [
+   "what"
+  ]
+ },
+ {
+  "id": "n5-457",
+  "page": 23,
+  "kanji": "二",
+  "kana": "に",
+  "english": "two",
+  "accept": [
+   "2"
+  ]
+ },
+ {
+  "id": "n5-458",
+  "page": 23,
+  "kanji": "賑やか",
+  "kana": "にぎやか",
+  "english": "bustling, busy",
+  "accept": [
+   "lively"
+  ]
+ },
+ {
+  "id": "n5-459",
+  "page": 24,
+  "kanji": "肉",
+  "kana": "にく",
+  "english": "meat"
+ },
+ {
+  "id": "n5-460",
+  "page": 24,
+  "kanji": "西",
+  "kana": "にし",
+  "english": "west"
+ },
+ {
+  "id": "n5-461",
+  "page": 24,
+  "kanji": "日曜日",
+  "kana": "にちようび",
+  "english": "Sunday"
+ },
+ {
+  "id": "n5-462",
+  "page": 24,
+  "kanji": "荷物",
+  "kana": "にもつ",
+  "english": "luggage",
+  "accept": [
+   "baggage",
+   "bags"
+  ]
+ },
+ {
+  "id": "n5-463",
+  "page": 24,
+  "kanji": "",
+  "kana": "ニュース",
+  "english": "news"
+ },
+ {
+  "id": "n5-464",
+  "page": 24,
+  "kanji": "庭",
+  "kana": "にわ",
+  "english": "garden"
+ },
+ {
+  "id": "n5-465",
+  "page": 24,
+  "kanji": "脱ぐ",
+  "kana": "ぬぐ",
+  "english": "to take off clothes",
+  "accept": [
+   "take off"
+  ]
+ },
+ {
+  "id": "n5-466",
+  "page": 24,
+  "kanji": "温い",
+  "kana": "ぬるい",
+  "english": "lukewarm",
+  "accept": [
+   "luke warm",
+   "tepid"
+  ]
+ },
+ {
+  "id": "n5-467",
+  "page": 24,
+  "kanji": "",
+  "kana": "ネクタイ",
+  "english": "tie, necktie",
+  "accept": [
+   "necktie"
+  ]
+ },
+ {
+  "id": "n5-468",
+  "page": 24,
+  "kanji": "猫",
+  "kana": "ねこ",
+  "english": "cat"
+ },
+ {
+  "id": "n5-469",
+  "page": 24,
+  "kanji": "寝る",
+  "kana": "ねる",
+  "english": "to go to bed, to sleep",
+  "accept": [
+   "sleep",
+   "go to bed"
+  ]
+ },
+ {
+  "id": "n5-470",
+  "page": 24,
+  "kanji": "",
+  "kana": "ノート",
+  "english": "notebook, exercise book"
+ },
+ {
+  "id": "n5-471",
+  "page": 24,
+  "kanji": "登る",
+  "kana": "のぼる",
+  "english": "to climb"
+ },
+ {
+  "id": "n5-472",
+  "page": 24,
+  "kanji": "飲み物",
+  "kana": "のみもの",
+  "english": "a drink",
+  "accept": [
+   "drink",
+   "beverage"
+  ]
+ },
+ {
+  "id": "n5-473",
+  "page": 24,
+  "kanji": "飲む",
+  "kana": "のむ",
+  "english": "to drink"
+ },
+ {
+  "id": "n5-474",
+  "page": 24,
+  "kanji": "乗る",
+  "kana": "のる",
+  "english": "to get on, to ride",
+  "accept": [
+   "ride",
+   "board",
+   "get on"
+  ]
+ },
+ {
+  "id": "n5-475",
+  "page": 24,
+  "kanji": "歯",
+  "kana": "は",
+  "english": "tooth",
+  "accept": [
+   "teeth"
+  ]
+ },
+ {
+  "id": "n5-476",
+  "page": 24,
+  "kanji": "",
+  "kana": "パーティー",
+  "english": "party"
+ },
+ {
+  "id": "n5-477",
+  "page": 24,
+  "kanji": "",
+  "kana": "はい",
+  "english": "yes"
+ },
+ {
+  "id": "n5-478",
+  "page": 24,
+  "kanji": "灰皿",
+  "kana": "はいざら",
+  "english": "ashtray"
+ },
+ {
+  "id": "n5-479",
+  "page": 25,
+  "kanji": "入る",
+  "kana": "はいる",
+  "english": "to enter, to contain",
+  "accept": [
+   "enter",
+   "go in",
+   "contain"
+  ]
+ },
+ {
+  "id": "n5-480",
+  "page": 25,
+  "kanji": "葉書",
+  "kana": "はがき",
+  "english": "postcard",
+  "accept": [
+   "post card"
+  ]
+ },
+ {
+  "id": "n5-481",
+  "page": 25,
+  "kanji": "",
+  "kana": "はく",
+  "english": "to wear, to put on (trousers, shoes)",
+  "accept": [
+   "wear",
+   "put on"
+  ]
+ },
+ {
+  "id": "n5-482",
+  "page": 25,
+  "kanji": "箱",
+  "kana": "はこ",
+  "english": "box"
+ },
+ {
+  "id": "n5-483",
+  "page": 25,
+  "kanji": "橋",
+  "kana": "はし",
+  "english": "bridge"
+ },
+ {
+  "id": "n5-484",
+  "page": 25,
+  "kanji": "",
+  "kana": "はし",
+  "english": "chopsticks"
+ },
+ {
+  "id": "n5-485",
+  "page": 25,
+  "kanji": "始まる",
+  "kana": "はじまる",
+  "english": "to begin",
+  "accept": [
+   "start"
+  ]
+ },
+ {
+  "id": "n5-486",
+  "page": 25,
+  "kanji": "初め/始め",
+  "kana": "はじめ",
+  "english": "beginning",
+  "accept": [
+   "start"
+  ]
+ },
+ {
+  "id": "n5-487",
+  "page": 25,
+  "kanji": "初めて",
+  "kana": "はじめて",
+  "english": "for the first time",
+  "accept": [
+   "first time"
+  ]
+ },
+ {
+  "id": "n5-488",
+  "page": 25,
+  "kanji": "走る",
+  "kana": "はしる",
+  "english": "to run"
+ },
+ {
+  "id": "n5-489",
+  "page": 25,
+  "kanji": "",
+  "kana": "バス",
+  "english": "bus"
+ },
+ {
+  "id": "n5-490",
+  "page": 25,
+  "kanji": "",
+  "kana": "バター",
+  "english": "butter"
+ },
+ {
+  "id": "n5-491",
+  "page": 25,
+  "kanji": "二十歳",
+  "kana": "はたち",
+  "english": "20 years old, 20th year",
+  "accept": [
+   "20 years old"
+  ]
+ },
+ {
+  "id": "n5-492",
+  "page": 25,
+  "kanji": "働く",
+  "kana": "はたらく",
+  "english": "to work",
+  "accept": [
+   "work"
+  ]
+ },
+ {
+  "id": "n5-493",
+  "page": 25,
+  "kanji": "八",
+  "kana": "はち",
+  "english": "eight",
+  "accept": [
+   "8"
+  ]
+ },
+ {
+  "id": "n5-494",
+  "page": 25,
+  "kanji": "二十日",
+  "kana": "はつか",
+  "english": "twenty days, twentieth",
+  "accept": [
+   "20th",
+   "20 days"
+  ]
+ },
+ {
+  "id": "n5-495",
+  "page": 25,
+  "kanji": "花",
+  "kana": "はな",
+  "english": "flower"
+ },
+ {
+  "id": "n5-496",
+  "page": 25,
+  "kanji": "鼻",
+  "kana": "はな",
+  "english": "nose"
+ },
+ {
+  "id": "n5-497",
+  "page": 25,
+  "kanji": "話",
+  "kana": "はなし",
+  "english": "talk, story"
+ },
+ {
+  "id": "n5-498",
+  "page": 25,
+  "kanji": "話す",
+  "kana": "はなす",
+  "english": "to speak"
+ },
+ {
+  "id": "n5-499",
+  "page": 26,
+  "kanji": "早い",
+  "kana": "はやい",
+  "english": "early",
+  "accept": [
+   "fast",
+   "soon"
+  ]
+ },
+ {
+  "id": "n5-500",
+  "page": 26,
+  "kanji": "速い",
+  "kana": "はやい",
+  "english": "quick",
+  "accept": [
+   "fast",
+   "speedy"
+  ]
+ },
+ {
+  "id": "n5-501",
+  "page": 26,
+  "kanji": "春",
+  "kana": "はる",
+  "english": "spring"
+ },
+ {
+  "id": "n5-502",
+  "page": 26,
+  "kanji": "貼る",
+  "kana": "はる",
+  "english": "to stick",
+  "accept": [
+   "paste",
+   "stick on"
+  ]
+ },
+ {
+  "id": "n5-503",
+  "page": 26,
+  "kanji": "晴れ",
+  "kana": "はれ",
+  "english": "clear weather",
+  "accept": [
+   "sunny",
+   "fine weather"
+  ]
+ },
+ {
+  "id": "n5-504",
+  "page": 26,
+  "kanji": "晴れる",
+  "kana": "はれる",
+  "english": "to be sunny",
+  "accept": [
+   "clear up",
+   "be clear"
+  ]
+ },
+ {
+  "id": "n5-505",
+  "page": 26,
+  "kanji": "半",
+  "kana": "はん",
+  "english": "half"
+ },
+ {
+  "id": "n5-506",
+  "page": 26,
+  "kanji": "晩",
+  "kana": "ばん",
+  "english": "evening",
+  "accept": [
+   "night"
+  ]
+ },
+ {
+  "id": "n5-507",
+  "page": 26,
+  "kanji": "",
+  "kana": "パン",
+  "english": "bread"
+ },
+ {
+  "id": "n5-508",
+  "page": 26,
+  "kanji": "",
+  "kana": "ハンカチ",
+  "english": "handkerchief"
+ },
+ {
+  "id": "n5-509",
+  "page": 26,
+  "kanji": "番号",
+  "kana": "ばんごう",
+  "english": "number",
+  "accept": [
+   "number"
+  ]
+ },
+ {
+  "id": "n5-510",
+  "page": 26,
+  "kanji": "晩御飯",
+  "kana": "ばんごはん",
+  "english": "evening meal",
+  "accept": [
+   "dinner",
+   "supper"
+  ]
+ },
+ {
+  "id": "n5-511",
+  "page": 26,
+  "kanji": "半分",
+  "kana": "はんぶん",
+  "english": "half"
+ },
+ {
+  "id": "n5-512",
+  "page": 26,
+  "kanji": "東",
+  "kana": "ひがし",
+  "english": "east"
+ },
+ {
+  "id": "n5-513",
+  "page": 26,
+  "kanji": "引く",
+  "kana": "ひく",
+  "english": "to pull"
+ },
+ {
+  "id": "n5-514",
+  "page": 26,
+  "kanji": "弾く",
+  "kana": "ひく",
+  "english": "to play (a stringed instrument or piano)"
+ },
+ {
+  "id": "n5-515",
+  "page": 26,
+  "kanji": "低い",
+  "kana": "ひくい",
+  "english": "low, short",
+  "accept": [
+   "low"
+  ]
+ },
+ {
+  "id": "n5-516",
+  "page": 26,
+  "kanji": "飛行機",
+  "kana": "ひこうき",
+  "english": "aeroplane",
+  "accept": [
+   "airplane",
+   "plane",
+   "aircraft"
+  ]
+ },
+ {
+  "id": "n5-517",
+  "page": 26,
+  "kanji": "左",
+  "kana": "ひだり",
+  "english": "left hand side",
+  "accept": [
+   "left"
+  ]
+ },
+ {
+  "id": "n5-518",
+  "page": 26,
+  "kanji": "人",
+  "kana": "ひと",
+  "english": "person"
+ },
+ {
+  "id": "n5-519",
+  "page": 27,
+  "kanji": "一つ",
+  "kana": "ひとつ",
+  "english": "one (thing)"
+ },
+ {
+  "id": "n5-520",
+  "page": 27,
+  "kanji": "一月",
+  "kana": "ひとつき",
+  "english": "one month",
+  "accept": [
+   "a month"
+  ]
+ },
+ {
+  "id": "n5-521",
+  "page": 27,
+  "kanji": "一人",
+  "kana": "ひとり",
+  "english": "one person",
+  "accept": [
+   "alone",
+   "one"
+  ]
+ },
+ {
+  "id": "n5-522",
+  "page": 27,
+  "kanji": "暇",
+  "kana": "ひま",
+  "english": "free time",
+  "accept": [
+   "spare time",
+   "free"
+  ]
+ },
+ {
+  "id": "n5-523",
+  "page": 27,
+  "kanji": "百",
+  "kana": "ひゃく",
+  "english": "hundred",
+  "accept": [
+   "100"
+  ]
+ },
+ {
+  "id": "n5-524",
+  "page": 27,
+  "kanji": "病院",
+  "kana": "びょういん",
+  "english": "hospital"
+ },
+ {
+  "id": "n5-525",
+  "page": 27,
+  "kanji": "病気",
+  "kana": "びょうき",
+  "english": "illness",
+  "accept": [
+   "sickness",
+   "disease"
+  ]
+ },
+ {
+  "id": "n5-526",
+  "page": 27,
+  "kanji": "昼",
+  "kana": "ひる",
+  "english": "noon, daytime",
+  "accept": [
+   "daytime",
+   "noon"
+  ]
+ },
+ {
+  "id": "n5-527",
+  "page": 27,
+  "kanji": "昼御飯",
+  "kana": "ひるごはん",
+  "english": "midday meal",
+  "accept": [
+   "lunch"
+  ]
+ },
+ {
+  "id": "n5-528",
+  "page": 27,
+  "kanji": "広い",
+  "kana": "ひろい",
+  "english": "spacious, wide",
+  "accept": [
+   "wide",
+   "broad",
+   "big"
+  ]
+ },
+ {
+  "id": "n5-529",
+  "page": 27,
+  "kanji": "",
+  "kana": "フィルム",
+  "english": "roll of film",
+  "accept": [
+   "film"
+  ]
+ },
+ {
+  "id": "n5-530",
+  "page": 27,
+  "kanji": "封筒",
+  "kana": "ふうとう",
+  "english": "envelope"
+ },
+ {
+  "id": "n5-531",
+  "page": 27,
+  "kanji": "",
+  "kana": "プール",
+  "english": "swimming pool",
+  "accept": [
+   "pool"
+  ]
+ },
+ {
+  "id": "n5-532",
+  "page": 27,
+  "kanji": "",
+  "kana": "フォーク",
+  "english": "fork"
+ },
+ {
+  "id": "n5-533",
+  "page": 27,
+  "kanji": "吹く",
+  "kana": "ふく",
+  "english": "to blow",
+  "accept": [
+   "blow"
+  ]
+ },
+ {
+  "id": "n5-534",
+  "page": 27,
+  "kanji": "服",
+  "kana": "ふく",
+  "english": "clothes"
+ },
+ {
+  "id": "n5-535",
+  "page": 27,
+  "kanji": "二つ",
+  "kana": "ふたつ",
+  "english": "two (things)"
+ },
+ {
+  "id": "n5-536",
+  "page": 27,
+  "kanji": "豚肉",
+  "kana": "ぶたにく",
+  "english": "pork",
+  "accept": [
+   "pig meat"
+  ]
+ },
+ {
+  "id": "n5-537",
+  "page": 27,
+  "kanji": "二人",
+  "kana": "ふたり",
+  "english": "two people",
+  "accept": [
+   "two persons",
+   "a couple"
+  ]
+ },
+ {
+  "id": "n5-538",
+  "page": 27,
+  "kanji": "二日",
+  "kana": "ふつか",
+  "english": "two days, second day of the month",
+  "accept": [
+   "2nd"
+  ]
+ },
+ {
+  "id": "n5-539",
+  "page": 28,
+  "kanji": "太い",
+  "kana": "ふとい",
+  "english": "fat, thick"
+ },
+ {
+  "id": "n5-540",
+  "page": 28,
+  "kanji": "冬",
+  "kana": "ふゆ",
+  "english": "winter"
+ },
+ {
+  "id": "n5-541",
+  "page": 28,
+  "kanji": "降る",
+  "kana": "ふる",
+  "english": "to fall (rain, snow)",
+  "accept": [
+   "fall",
+   "rain",
+   "snow"
+  ]
+ },
+ {
+  "id": "n5-542",
+  "page": 28,
+  "kanji": "古い",
+  "kana": "ふるい",
+  "english": "old (not for people)"
+ },
+ {
+  "id": "n5-543",
+  "page": 28,
+  "kanji": "",
+  "kana": "ふろ",
+  "english": "bath",
+  "accept": [
+   "bath"
+  ]
+ },
+ {
+  "id": "n5-544",
+  "page": 28,
+  "kanji": "文章",
+  "kana": "ぶんしょう",
+  "english": "sentence, text",
+  "accept": [
+   "writing",
+   "text"
+  ]
+ },
+ {
+  "id": "n5-545",
+  "page": 28,
+  "kanji": "",
+  "kana": "ページ",
+  "english": "page"
+ },
+ {
+  "id": "n5-546",
+  "page": 28,
+  "kanji": "下手",
+  "kana": "へた",
+  "english": "unskillful",
+  "accept": [
+   "bad at",
+   "unskilled",
+   "poor at"
+  ]
+ },
+ {
+  "id": "n5-547",
+  "page": 28,
+  "kanji": "",
+  "kana": "ベッド",
+  "english": "bed"
+ },
+ {
+  "id": "n5-548",
+  "page": 28,
+  "kanji": "",
+  "kana": "ペット",
+  "english": "pet"
+ },
+ {
+  "id": "n5-549",
+  "page": 28,
+  "kanji": "部屋",
+  "kana": "へや",
+  "english": "room"
+ },
+ {
+  "id": "n5-550",
+  "page": 28,
+  "kanji": "辺",
+  "kana": "へん",
+  "english": "area",
+  "accept": [
+   "vicinity",
+   "neighbourhood",
+   "neighborhood"
+  ]
+ },
+ {
+  "id": "n5-551",
+  "page": 28,
+  "kanji": "",
+  "kana": "ペン",
+  "english": "pen"
+ },
+ {
+  "id": "n5-552",
+  "page": 28,
+  "kanji": "勉強する",
+  "kana": "べんきょうする",
+  "english": "to study",
+  "accept": [
+   "study"
+  ]
+ },
+ {
+  "id": "n5-553",
+  "page": 28,
+  "kanji": "便利",
+  "kana": "べんり",
+  "english": "useful, convenient",
+  "accept": [
+   "convenient",
+   "handy"
+  ]
+ },
+ {
+  "id": "n5-554",
+  "page": 28,
+  "kanji": "帽子",
+  "kana": "ぼうし",
+  "english": "hat",
+  "accept": [
+   "cap"
+  ]
+ },
+ {
+  "id": "n5-555",
+  "page": 28,
+  "kanji": "",
+  "kana": "ボールペン",
+  "english": "ball-point pen",
+  "accept": [
+   "ballpoint pen",
+   "pen"
+  ]
+ },
+ {
+  "id": "n5-556",
+  "page": 28,
+  "kanji": "",
+  "kana": "ほか",
+  "english": "other, the rest",
+  "accept": [
+   "other",
+   "else",
+   "another"
+  ]
+ },
+ {
+  "id": "n5-557",
+  "page": 28,
+  "kanji": "",
+  "kana": "ポケット",
+  "english": "pocket"
+ },
+ {
+  "id": "n5-558",
+  "page": 28,
+  "kanji": "欲しい",
+  "kana": "ほしい",
+  "english": "want",
+  "accept": [
+   "want",
+   "desire"
+  ]
+ },
+ {
+  "id": "n5-559",
+  "page": 29,
+  "kanji": "",
+  "kana": "ポスト",
+  "english": "post",
+  "accept": [
+   "post box",
+   "mailbox",
+   "postbox"
+  ]
+ },
+ {
+  "id": "n5-560",
+  "page": 29,
+  "kanji": "細い",
+  "kana": "ほそい",
+  "english": "thin",
+  "accept": [
+   "slim",
+   "narrow",
+   "thin"
+  ]
+ },
+ {
+  "id": "n5-561",
+  "page": 29,
+  "kanji": "",
+  "kana": "ボタン",
+  "english": "button"
+ },
+ {
+  "id": "n5-562",
+  "page": 29,
+  "kanji": "",
+  "kana": "ホテル",
+  "english": "hotel"
+ },
+ {
+  "id": "n5-563",
+  "page": 29,
+  "kanji": "本",
+  "kana": "ほん",
+  "english": "book"
+ },
+ {
+  "id": "n5-564",
+  "page": 29,
+  "kanji": "本棚",
+  "kana": "ほんだな",
+  "english": "bookshelves"
+ },
+ {
+  "id": "n5-565",
+  "page": 29,
+  "kanji": "",
+  "kana": "ほんとう",
+  "english": "truth",
+  "accept": [
+   "true",
+   "really",
+   "real"
+  ]
+ },
+ {
+  "id": "n5-566",
+  "page": 29,
+  "kanji": "毎朝",
+  "kana": "まいあさ",
+  "english": "every morning"
+ },
+ {
+  "id": "n5-567",
+  "page": 29,
+  "kanji": "毎月",
+  "kana": "まいげつ/まいつき",
+  "english": "every month",
+  "accept": [
+   "monthly"
+  ]
+ },
+ {
+  "id": "n5-568",
+  "page": 29,
+  "kanji": "毎週",
+  "kana": "まいしゅう",
+  "english": "every week",
+  "accept": [
+   "weekly"
+  ]
+ },
+ {
+  "id": "n5-569",
+  "page": 29,
+  "kanji": "毎日",
+  "kana": "まいにち",
+  "english": "every day",
+  "accept": [
+   "daily",
+   "everyday"
+  ]
+ },
+ {
+  "id": "n5-570",
+  "page": 29,
+  "kanji": "毎年",
+  "kana": "まいねん/まいとし",
+  "english": "every year",
+  "accept": [
+   "yearly",
+   "annually"
+  ]
+ },
+ {
+  "id": "n5-571",
+  "page": 29,
+  "kanji": "毎晩",
+  "kana": "まいばん",
+  "english": "every night"
+ },
+ {
+  "id": "n5-572",
+  "page": 29,
+  "kanji": "前",
+  "kana": "まえ",
+  "english": "before",
+  "accept": [
+   "front",
+   "in front"
+  ]
+ },
+ {
+  "id": "n5-573",
+  "page": 29,
+  "kanji": "曲がる",
+  "kana": "まがる",
+  "english": "to turn, to bend",
+  "accept": [
+   "turn",
+   "bend"
+  ]
+ },
+ {
+  "id": "n5-574",
+  "page": 29,
+  "kanji": "",
+  "kana": "まずい",
+  "english": "unpleasant",
+  "accept": [
+   "bad tasting",
+   "not tasty",
+   "tastes bad",
+   "awful"
+  ]
+ },
+ {
+  "id": "n5-575",
+  "page": 29,
+  "kanji": "",
+  "kana": "また",
+  "english": "again, and",
+  "accept": [
+   "again",
+   "also"
+  ]
+ },
+ {
+  "id": "n5-576",
+  "page": 29,
+  "kanji": "",
+  "kana": "まだ",
+  "english": "yet, still",
+  "accept": [
+   "still",
+   "not yet"
+  ]
+ },
+ {
+  "id": "n5-577",
+  "page": 29,
+  "kanji": "町",
+  "kana": "まち",
+  "english": "town, city",
+  "accept": [
+   "town"
+  ]
+ },
+ {
+  "id": "n5-578",
+  "page": 29,
+  "kanji": "待つ",
+  "kana": "まつ",
+  "english": "to wait"
+ },
+ {
+  "id": "n5-579",
+  "page": 30,
+  "kanji": "",
+  "kana": "まっすぐ",
+  "english": "straight ahead, direct",
+  "accept": [
+   "straight"
+  ]
+ },
+ {
+  "id": "n5-580",
+  "page": 30,
+  "kanji": "",
+  "kana": "マッチ",
+  "english": "match"
+ },
+ {
+  "id": "n5-581",
+  "page": 30,
+  "kanji": "窓",
+  "kana": "まど",
+  "english": "window"
+ },
+ {
+  "id": "n5-582",
+  "page": 30,
+  "kanji": "丸い/円い",
+  "kana": "まるい",
+  "english": "round, circular",
+  "accept": [
+   "round"
+  ]
+ },
+ {
+  "id": "n5-583",
+  "page": 30,
+  "kanji": "万",
+  "kana": "まん",
+  "english": "ten thousand",
+  "accept": [
+   "10000",
+   "10,000"
+  ]
+ },
+ {
+  "id": "n5-584",
+  "page": 30,
+  "kanji": "万年筆",
+  "kana": "まんねんひつ",
+  "english": "fountain pen"
+ },
+ {
+  "id": "n5-585",
+  "page": 30,
+  "kanji": "磨く",
+  "kana": "みがく",
+  "english": "to brush (teeth), to polish",
+  "accept": [
+   "brush teeth",
+   "polish"
+  ]
+ },
+ {
+  "id": "n5-586",
+  "page": 30,
+  "kanji": "右",
+  "kana": "みぎ",
+  "english": "right side",
+  "accept": [
+   "right"
+  ]
+ },
+ {
+  "id": "n5-587",
+  "page": 30,
+  "kanji": "短い",
+  "kana": "みじかい",
+  "english": "short"
+ },
+ {
+  "id": "n5-588",
+  "page": 30,
+  "kanji": "水",
+  "kana": "みず",
+  "english": "water"
+ },
+ {
+  "id": "n5-589",
+  "page": 30,
+  "kanji": "店",
+  "kana": "みせ",
+  "english": "shop",
+  "accept": [
+   "store"
+  ]
+ },
+ {
+  "id": "n5-590",
+  "page": 30,
+  "kanji": "見せる",
+  "kana": "みせる",
+  "english": "to show"
+ },
+ {
+  "id": "n5-591",
+  "page": 30,
+  "kanji": "道",
+  "kana": "みち",
+  "english": "street",
+  "accept": [
+   "road",
+   "way"
+  ]
+ },
+ {
+  "id": "n5-592",
+  "page": 30,
+  "kanji": "三日",
+  "kana": "みっか",
+  "english": "three days, third day of the month",
+  "accept": [
+   "3rd"
+  ]
+ },
+ {
+  "id": "n5-593",
+  "page": 30,
+  "kanji": "三つ",
+  "kana": "みっつ",
+  "english": "three (things)"
+ },
+ {
+  "id": "n5-594",
+  "page": 30,
+  "kanji": "緑",
+  "kana": "みどり",
+  "english": "green"
+ },
+ {
+  "id": "n5-595",
+  "page": 30,
+  "kanji": "皆さん",
+  "kana": "みなさん",
+  "english": "everyone",
+  "accept": [
+   "everybody",
+   "all"
+  ]
+ },
+ {
+  "id": "n5-596",
+  "page": 30,
+  "kanji": "南",
+  "kana": "みなみ",
+  "english": "south"
+ },
+ {
+  "id": "n5-597",
+  "page": 30,
+  "kanji": "耳",
+  "kana": "みみ",
+  "english": "ear"
+ },
+ {
+  "id": "n5-598",
+  "page": 30,
+  "kanji": "見る/観る",
+  "kana": "みる",
+  "english": "to see, to watch",
+  "accept": [
+   "see",
+   "watch",
+   "look"
+  ]
+ },
+ {
+  "id": "n5-599",
+  "page": 31,
+  "kanji": "",
+  "kana": "みんな",
+  "english": "everyone",
+  "accept": [
+   "everybody",
+   "all"
+  ]
+ },
+ {
+  "id": "n5-600",
+  "page": 31,
+  "kanji": "六日",
+  "kana": "むいか",
+  "english": "six days, sixth day of the month",
+  "accept": [
+   "6th"
+  ]
+ },
+ {
+  "id": "n5-601",
+  "page": 31,
+  "kanji": "向こう",
+  "kana": "むこう",
+  "english": "over there",
+  "accept": [
+   "the other side",
+   "beyond"
+  ]
+ },
+ {
+  "id": "n5-602",
+  "page": 31,
+  "kanji": "難しい",
+  "kana": "むずかしい",
+  "english": "difficult",
+  "accept": [
+   "hard"
+  ]
+ },
+ {
+  "id": "n5-603",
+  "page": 31,
+  "kanji": "六つ",
+  "kana": "むっつ",
+  "english": "six (things)"
+ },
+ {
+  "id": "n5-604",
+  "page": 31,
+  "kanji": "村",
+  "kana": "むら",
+  "english": "village",
+  "accept": [
+   "village"
+  ]
+ },
+ {
+  "id": "n5-605",
+  "page": 31,
+  "kanji": "目",
+  "kana": "め",
+  "english": "eye"
+ },
+ {
+  "id": "n5-606",
+  "page": 31,
+  "kanji": "",
+  "kana": "メートル",
+  "english": "metre",
+  "accept": [
+   "meter"
+  ]
+ },
+ {
+  "id": "n5-607",
+  "page": 31,
+  "kanji": "眼鏡",
+  "kana": "めがね",
+  "english": "glasses",
+  "accept": [
+   "spectacles",
+   "eyeglasses"
+  ]
+ },
+ {
+  "id": "n5-608",
+  "page": 31,
+  "kanji": "",
+  "kana": "もう",
+  "english": "already",
+  "accept": [
+   "anymore",
+   "already"
+  ]
+ },
+ {
+  "id": "n5-609",
+  "page": 31,
+  "kanji": "もう一度",
+  "kana": "もういちど",
+  "english": "again",
+  "accept": [
+   "once more",
+   "one more time"
+  ]
+ },
+ {
+  "id": "n5-610",
+  "page": 31,
+  "kanji": "木曜日",
+  "kana": "もくようび",
+  "english": "Thursday"
+ },
+ {
+  "id": "n5-611",
+  "page": 31,
+  "kanji": "持つ",
+  "kana": "もつ",
+  "english": "to hold",
+  "accept": [
+   "have",
+   "carry"
+  ]
+ },
+ {
+  "id": "n5-612",
+  "page": 31,
+  "kanji": "",
+  "kana": "もっと",
+  "english": "more"
+ },
+ {
+  "id": "n5-613",
+  "page": 31,
+  "kanji": "物",
+  "kana": "もの",
+  "english": "thing",
+  "accept": [
+   "object",
+   "things"
+  ]
+ },
+ {
+  "id": "n5-614",
+  "page": 31,
+  "kanji": "門",
+  "kana": "もん",
+  "english": "gate"
+ },
+ {
+  "id": "n5-615",
+  "page": 31,
+  "kanji": "問題",
+  "kana": "もんだい",
+  "english": "problem",
+  "accept": [
+   "question",
+   "issue"
+  ]
+ },
+ {
+  "id": "n5-616",
+  "page": 31,
+  "kanji": "八百屋",
+  "kana": "やおや",
+  "english": "greengrocer",
+  "accept": [
+   "vegetable store",
+   "vegetable shop",
+   "fruit and vegetable shop"
+  ]
+ },
+ {
+  "id": "n5-617",
+  "page": 31,
+  "kanji": "野菜",
+  "kana": "やさい",
+  "english": "vegetable",
+  "accept": [
+   "vegetables",
+   "veg"
+  ]
+ },
+ {
+  "id": "n5-618",
+  "page": 31,
+  "kanji": "易しい",
+  "kana": "やさしい",
+  "english": "easy, simple",
+  "accept": [
+   "easy",
+   "simple"
+  ]
+ },
+ {
+  "id": "n5-619",
+  "page": 32,
+  "kanji": "安い",
+  "kana": "やすい",
+  "english": "cheap",
+  "accept": [
+   "inexpensive"
+  ]
+ },
+ {
+  "id": "n5-620",
+  "page": 32,
+  "kanji": "休み",
+  "kana": "やすみ",
+  "english": "rest, holiday",
+  "accept": [
+   "break",
+   "day off",
+   "vacation"
+  ]
+ },
+ {
+  "id": "n5-621",
+  "page": 32,
+  "kanji": "休む",
+  "kana": "やすむ",
+  "english": "to rest"
+ },
+ {
+  "id": "n5-622",
+  "page": 32,
+  "kanji": "八つ",
+  "kana": "やっつ",
+  "english": "eight (things)"
+ },
+ {
+  "id": "n5-623",
+  "page": 32,
+  "kanji": "山",
+  "kana": "やま",
+  "english": "mountain"
+ },
+ {
+  "id": "n5-624",
+  "page": 32,
+  "kanji": "",
+  "kana": "やる",
+  "english": "to do",
+  "accept": [
+   "give"
+  ]
+ },
+ {
+  "id": "n5-625",
+  "page": 32,
+  "kanji": "夕方",
+  "kana": "ゆうがた",
+  "english": "evening"
+ },
+ {
+  "id": "n5-626",
+  "page": 32,
+  "kanji": "夕飯",
+  "kana": "ゆうはん",
+  "english": "dinner",
+  "accept": [
+   "evening meal",
+   "supper"
+  ]
+ },
+ {
+  "id": "n5-627",
+  "page": 32,
+  "kanji": "郵便局",
+  "kana": "ゆうびんきょく",
+  "english": "post office",
+  "accept": [
+   "post office"
+  ]
+ },
+ {
+  "id": "n5-628",
+  "page": 32,
+  "kanji": "昨夜",
+  "kana": "ゆうべ",
+  "english": "last night",
+  "accept": [
+   "yesterday evening"
+  ]
+ },
+ {
+  "id": "n5-629",
+  "page": 32,
+  "kanji": "有名",
+  "kana": "ゆうめい",
+  "english": "famous"
+ },
+ {
+  "id": "n5-630",
+  "page": 32,
+  "kanji": "雪",
+  "kana": "ゆき",
+  "english": "snow"
+ },
+ {
+  "id": "n5-631",
+  "page": 32,
+  "kanji": "行く",
+  "kana": "ゆく",
+  "english": "to go"
+ },
+ {
+  "id": "n5-632",
+  "page": 32,
+  "kanji": "",
+  "kana": "ゆっくりと",
+  "english": "slowly",
+  "accept": [
+   "slowly"
+  ]
+ },
+ {
+  "id": "n5-633",
+  "page": 32,
+  "kanji": "八日",
+  "kana": "ようか",
+  "english": "eight days, eighth day of the month",
+  "accept": [
+   "8th"
+  ]
+ },
+ {
+  "id": "n5-634",
+  "page": 32,
+  "kanji": "洋服",
+  "kana": "ようふく",
+  "english": "western-style clothes",
+  "accept": [
+   "clothes",
+   "western clothes"
+  ]
+ },
+ {
+  "id": "n5-635",
+  "page": 32,
+  "kanji": "",
+  "kana": "よく",
+  "english": "often, well",
+  "accept": [
+   "frequently",
+   "well",
+   "often"
+  ]
+ },
+ {
+  "id": "n5-636",
+  "page": 32,
+  "kanji": "横",
+  "kana": "よこ",
+  "english": "beside, side, width",
+  "accept": [
+   "side",
+   "width",
+   "horizontal"
+  ]
+ },
+ {
+  "id": "n5-637",
+  "page": 32,
+  "kanji": "四日",
+  "kana": "よっか",
+  "english": "four days, fourth day of the month",
+  "accept": [
+   "4th"
+  ]
+ },
+ {
+  "id": "n5-638",
+  "page": 32,
+  "kanji": "四つ",
+  "kana": "よっつ",
+  "english": "four (things)"
+ },
+ {
+  "id": "n5-639",
+  "page": 33,
+  "kanji": "呼ぶ",
+  "kana": "よぶ",
+  "english": "to call out, to invite",
+  "accept": [
+   "call",
+   "invite"
+  ]
+ },
+ {
+  "id": "n5-640",
+  "page": 33,
+  "kanji": "読む",
+  "kana": "よむ",
+  "english": "to read"
+ },
+ {
+  "id": "n5-641",
+  "page": 33,
+  "kanji": "夜",
+  "kana": "よる",
+  "english": "evening, night",
+  "accept": [
+   "night"
+  ]
+ },
+ {
+  "id": "n5-642",
+  "page": 33,
+  "kanji": "弱い",
+  "kana": "よわい",
+  "english": "weak"
+ },
+ {
+  "id": "n5-643",
+  "page": 33,
+  "kanji": "来月",
+  "kana": "らいげつ",
+  "english": "next month"
+ },
+ {
+  "id": "n5-644",
+  "page": 33,
+  "kanji": "来週",
+  "kana": "らいしゅう",
+  "english": "next week"
+ },
+ {
+  "id": "n5-645",
+  "page": 33,
+  "kanji": "来年",
+  "kana": "らいねん",
+  "english": "next year"
+ },
+ {
+  "id": "n5-646",
+  "page": 33,
+  "kanji": "",
+  "kana": "ラジオ",
+  "english": "radio"
+ },
+ {
+  "id": "n5-647",
+  "page": 33,
+  "kanji": "",
+  "kana": "ラジカセ/ラジオカセット",
+  "english": "radio cassette player"
+ },
+ {
+  "id": "n5-648",
+  "page": 33,
+  "kanji": "",
+  "kana": "りっぱ",
+  "english": "splendid",
+  "accept": [
+   "magnificent",
+   "fine",
+   "great"
+  ]
+ },
+ {
+  "id": "n5-649",
+  "page": 33,
+  "kanji": "留学生",
+  "kana": "りゅうがくせい",
+  "english": "overseas student",
+  "accept": [
+   "international student",
+   "exchange student",
+   "foreign student"
+  ]
+ },
+ {
+  "id": "n5-650",
+  "page": 33,
+  "kanji": "両親",
+  "kana": "りょうしん",
+  "english": "both parents",
+  "accept": [
+   "parents"
+  ]
+ },
+ {
+  "id": "n5-651",
+  "page": 33,
+  "kanji": "料理",
+  "kana": "りょうり",
+  "english": "cuisine",
+  "accept": [
+   "cooking",
+   "food",
+   "dish"
+  ]
+ },
+ {
+  "id": "n5-652",
+  "page": 33,
+  "kanji": "旅行",
+  "kana": "りょこう",
+  "english": "travel",
+  "accept": [
+   "trip",
+   "journey"
+  ]
+ },
+ {
+  "id": "n5-653",
+  "page": 33,
+  "kanji": "零",
+  "kana": "れい",
+  "english": "zero",
+  "accept": [
+   "0"
+  ]
+ },
+ {
+  "id": "n5-654",
+  "page": 33,
+  "kanji": "冷蔵庫",
+  "kana": "れいぞうこ",
+  "english": "refrigerator",
+  "accept": [
+   "fridge"
+  ]
+ },
+ {
+  "id": "n5-655",
+  "page": 33,
+  "kanji": "",
+  "kana": "レコード",
+  "english": "record"
+ },
+ {
+  "id": "n5-656",
+  "page": 33,
+  "kanji": "",
+  "kana": "レストラン",
+  "english": "restaurant"
+ },
+ {
+  "id": "n5-657",
+  "page": 33,
+  "kanji": "練習する",
+  "kana": "れんしゅうする",
+  "english": "to practice",
+  "accept": [
+   "practise",
+   "practice"
+  ]
+ },
+ {
+  "id": "n5-658",
+  "page": 33,
+  "kanji": "廊下",
+  "kana": "ろうか",
+  "english": "corridor",
+  "accept": [
+   "hallway",
+   "hall"
+  ]
+ },
+ {
+  "id": "n5-659",
+  "page": 34,
+  "kanji": "六",
+  "kana": "ろく",
+  "english": "six",
+  "accept": [
+   "6"
+  ]
+ },
+ {
+  "id": "n5-660",
+  "page": 34,
+  "kanji": "",
+  "kana": "ワイシャツ",
+  "english": "business shirt",
+  "accept": [
+   "dress shirt",
+   "white shirt"
+  ]
+ },
+ {
+  "id": "n5-661",
+  "page": 34,
+  "kanji": "若い",
+  "kana": "わかい",
+  "english": "young"
+ },
+ {
+  "id": "n5-662",
+  "page": 34,
+  "kanji": "分かる",
+  "kana": "わかる",
+  "english": "to understand",
+  "accept": [
+   "be understood",
+   "know",
+   "get it"
+  ]
+ },
+ {
+  "id": "n5-663",
+  "page": 34,
+  "kanji": "忘れる",
+  "kana": "わすれる",
+  "english": "to forget"
+ },
+ {
+  "id": "n5-664",
+  "page": 34,
+  "kanji": "私",
+  "kana": "わたくし",
+  "english": "(humble) I, myself",
+  "accept": [
+   "i"
+  ]
+ },
+ {
+  "id": "n5-665",
+  "page": 34,
+  "kanji": "私",
+  "kana": "わたし",
+  "english": "i, myself",
+  "accept": [
+   "i",
+   "me"
+  ]
+ },
+ {
+  "id": "n5-666",
+  "page": 34,
+  "kanji": "渡す",
+  "kana": "わたす",
+  "english": "to hand over",
+  "accept": [
+   "hand",
+   "give"
+  ]
+ },
+ {
+  "id": "n5-667",
+  "page": 34,
+  "kanji": "渡る",
+  "kana": "わたる",
+  "english": "to go across",
+  "accept": [
+   "cross"
+  ]
+ },
+ {
+  "id": "n5-668",
+  "page": 34,
+  "kanji": "悪い",
+  "kana": "わるい",
+  "english": "bad",
+  "accept": [
+   "wrong"
+  ]
+ },
+ {
+  "id": "n5-669",
+  "page": 34,
+  "kanji": "",
+  "kana": "より、ほう",
+  "english": "than (used for comparing)",
+  "accept": [
+   "comparison",
+   "more than",
+   "rather than"
+  ]
  }
 ]

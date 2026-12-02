@@ -4,7 +4,8 @@ import { allCardIds, decks } from "../lib/decks";
 import { kanji, n5Kanji } from "../lib/kanji";
 
 const N5 =
-  "日一国人年大十二本中長出三時行見月分後前生五間上東四今金九入学高円子外八六下来気小七山話女北午百書先名川千水半男西電校語土木聞食車何南万毎白天母火右読友左休父雨";
+  "日一国人年大十二本中長出三時行見月分後前生五間上東四今金九入学高円子外八六下来気小七山話女北午百書先名川千水半男西電校語土木聞食車何南万毎白天母火右読友左休父雨" +
+  "魚耳多安道社口少空足店会古新買週花立手駅目言飲";
 import { words } from "../lib/words";
 
 const byKana = (kana: string, kanji = "") =>
@@ -81,10 +82,12 @@ describe("grade", () => {
 });
 
 describe("word list", () => {
-  it("has every card from pages 1 to 11", () => {
-    expect(words).toHaveLength(217);
-    expect(new Set(words.map((w) => w.id)).size).toBe(217);
-    expect(new Set(words.map((w) => w.page))).toEqual(new Set([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]));
+  it("has every card from all 34 pages", () => {
+    expect(words).toHaveLength(667);
+    expect(new Set(words.map((w) => w.id)).size).toBe(667);
+    expect(new Set(words.map((w) => w.page))).toEqual(
+      new Set(Array.from({ length: 34 }, (_, i) => i + 1)),
+    );
   });
   it("shows no two cards with an identical prompt", () => {
     expect(new Set(words.map((w) => `${w.kanji}|${w.kana}`)).size).toBe(words.length);
@@ -101,13 +104,15 @@ describe("kanji list", () => {
   const byChar = (char: string) => kanji.find((k) => k.kanji === char)!;
 
   it("knows every kanji in the word list and every N5 kanji, once each", () => {
-    const inWords = words.flatMap((w) => Array.from(w.kanji)).filter((c) => /\p{sc=Han}/u.test(c));
+    const inWords = words
+      .flatMap((w) => Array.from(w.kanji))
+      .filter((c) => /\p{sc=Han}/u.test(c) && c !== "々");
     const known = new Set(kanji.map((k) => k.kanji));
     expect(known.size).toBe(kanji.length);
     for (const c of inWords) expect(known.has(c), c).toBe(true);
     for (const c of N5) expect(known.has(c), c).toBe(true);
   });
-  it("quizzes exactly the 80 N5 kanji in Kanji mode", () => {
+  it("quizzes exactly the 103 N5 kanji in Kanji mode", () => {
     expect(n5Kanji.map((k) => k.kanji).join("")).toBe(N5);
     expect(decks.kanji.cards.map((c) => c.prompt).join("")).toBe(N5);
   });
@@ -133,15 +138,15 @@ describe("kanji list", () => {
       expect(c.examples?.length, c.prompt).toBeGreaterThan(0);
       for (const e of c.examples!) expect(e.word, c.prompt).toContain(c.prompt);
     }
-    // Words from the pages being studied come first.
+    // Shortest words first, so the kanji on its own comes before longer words.
     expect(decks.kanji.cards.find((c) => c.prompt === "車")!.examples![0].word).toBe("車");
     expect(decks.kanji.cards.find((c) => c.prompt === "見")!.examples![0].word).toBe("見る");
   });
   it("shares no ids between decks", () => {
     expect(allCardIds.size).toBe(words.length + n5Kanji.length);
   });
-  it("gives every kanji a memory tip", () => {
-    for (const k of kanji) expect(k.tip.length, k.kanji).toBeGreaterThan(10);
+  it("gives every N5 kanji a memory tip", () => {
+    for (const k of n5Kanji) expect(k.tip?.length, k.kanji).toBeGreaterThan(10);
   });
   it("never gives away an accepted answer in the hint", () => {
     for (const k of kanji) {

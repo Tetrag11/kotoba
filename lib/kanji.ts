@@ -13,8 +13,11 @@ export type Kanji = {
   accept?: string[];
   /** The pieces it's built from, shown as a hint before answering. */
   parts?: Part[];
-  /** A story linking the shape to the meaning. A memory aid, not the kanji's history. */
-  tip: string;
+  /**
+   * A story linking the shape to the meaning. A memory aid, not the kanji's history.
+   * Every N5 kanji has one. Kanji above N5 only need a meaning.
+   */
+  tip?: string;
   /** How to tell it apart from a kanji that looks similar. */
   similar?: string;
   /** On the JLPT N5 kanji list. Only these are quizzed in Kanji mode. */
@@ -27,7 +30,7 @@ export type Kanji = {
 };
 
 /**
- * Every kanji the app knows: the 80 N5 kanji, in list order, then the other kanji used
+ * Every kanji the app knows: the 103 N5 kanji, in list order, then every other kanji used
  * in the word list. The others aren't quizzed, but their meanings still show under words.
  */
 export const kanji: Kanji[] = data;
