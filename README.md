@@ -2,10 +2,11 @@
 
 Practise Japanese by typing what each word or kanji means. It has two modes:
 
-- **Words:** pages 1 to 11 of the [JLPT N5 vocab list](http://www.tanos.co.uk/jlpt/): 218 entries,
-  which make 217 cards. After you answer, each kanji in the word is shown with its meaning.
-- **Kanji:** the 80 kanji on the JLPT N5 list (the version on
-  [JLPT Sensei](https://jlptsensei.com/jlpt-n5-kanji-list/)). **Show a hint** reveals the parts a kanji
+- **Words:** the whole [JLPT N5 vocab list](http://www.tanos.co.uk/jlpt/), all 34 pages: 669
+  entries, which make 667 cards. After you answer, each kanji in the word is shown with its meaning.
+- **Kanji:** the 103 kanji of the JLPT N5 level: the 80 on the common
+  [JLPT Sensei list](https://jlptsensei.com/jlpt-n5-kanji-list/), plus the 23 more on the old
+  JLPT Level 4 list (as recorded in KANJIDIC) that longer N5 lists include. **Show a hint** reveals the parts a kanji
   is built from. After you answer, you get a memory tip, how to tell it from look-alikes, and the
   words from the N5 list that use it.
 
@@ -64,7 +65,7 @@ npm test
 | Path | What's there |
 | --- | --- |
 | `data/words.json` | The vocabulary. `accept` lists extra answers that count as right. |
-| `data/kanji.json` | The kanji. The 80 marked `n5` are quizzed, with example words from the full N5 PDF. The rest are kanji used in the words but above N5: they're only used to show the meaning of each kanji under a word. |
+| `data/kanji.json` | The kanji. The 103 marked `n5` are quizzed, and have tips and example words. The rest are kanji used in the words but above N5: they only have a meaning, shown under each word. |
 | `lib/decks.ts` | Turns both lists into the cards the quiz shows |
 | `lib/grade.ts` | Answer checking |
 | `lib/session.ts` | Choosing words and running a session |
@@ -105,9 +106,18 @@ The PDF has a few errors, which are fixed in `data/words.json`:
 | いちにち (一日) | first of the month | one day | "First of the month" is ついたち. The old answer is still accepted. |
 | くらい (暗い) | gloomy | dark, gloomy | "Dark" is the main meaning |
 | きらい (嫌い) | hate | dislike, hate | "Dislike" is the usual translation |
+| せっけん | economy | soap | せっけん means soap. "Economy" is けいざい. |
+| だれか | 誰 | 誰か | Matches the reading |
+| はんぶん (半分) | half minute | half | 半分 means half |
+| わかる (分かる) | to be understood | to understand | Clearer. The old answer is still accepted. |
+| まがる | 曲る | 曲がる | Standard spelling |
+| さんぽする, そうじする, べんきょうする, れんしゅうする | 散歩, 掃除, 勉強, 練習 | 散歩する, 掃除する, 勉強する, 練習する | Matches the reading |
+| ラジカセ | Reading split into the meaning | ラジカセ/ラジオカセット, radio cassette player | A layout error in the PDF |
 
-The PDF also lists あの twice, as "that over there" and "um...". Both look identical on a card, so
-they're one card that accepts either meaning. Capitalisation and comma spacing were also tidied.
+The PDF also lists あの twice, as "that over there" and "um...", and たいへん twice, as "very" and
+"difficult situation". Each pair looks identical on a card, so it's one card that accepts either
+meaning. Some wordy meanings were shortened, such as "animal noise. to chirp, roar or croak etc." to
+"to make an animal sound (chirp, roar, croak)". Capitalisation and comma spacing were also tidied.
 
 ## Kanji meanings and tips
 
