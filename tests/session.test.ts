@@ -96,3 +96,12 @@ describe("session", () => {
     expect(sessionScore(recordAnswer(startSession(["a"]), false))).toEqual({ right: 0, tried: 1 });
   });
 });
+
+describe("a session of every card", () => {
+  it("includes each card exactly once", () => {
+    const progress: Progress = { w0: seen(3), w1: seen(1, 2) };
+    const ids = pickWords(list, progress, list.length);
+    expect(ids).toHaveLength(list.length);
+    expect(new Set(ids)).toEqual(new Set(list.map((w) => w.id)));
+  });
+});

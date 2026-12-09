@@ -15,7 +15,8 @@ import { decks, type Card, type DeckId } from "@/lib/decks";
 import { Quiz } from "./Quiz";
 import { WordGrid } from "./WordGrid";
 
-const SIZES = [10, 20, 50];
+/** Infinity means every card in the deck, each once. */
+const SIZES = [10, 20, 50, Infinity];
 
 type Storage = "ok" | "none" | "error";
 type Attempt = { id: string; wordId: string; answer: string; correct: boolean };
@@ -78,7 +79,7 @@ export function Study({
   function start() {
     setFinished(null);
     setUnsaved(0);
-    setSession(startSession(pickWords(deck.cards, progress, size)));
+    setSession(startSession(pickWords(deck.cards, progress, Math.min(size, deck.cards.length))));
   }
 
   async function finish(result: Session) {
@@ -159,11 +160,11 @@ export function Study({
               <input
                 type="radio"
                 name="size"
-                value={n}
+                value={n === Infinity ? "all" : n}
                 checked={size === n}
                 onChange={() => setSize(n)}
               />
-              <span>{n}</span>
+              <span>{n === Infinity ? "All" : n}</span>
             </label>
           ))}
         </fieldset>
